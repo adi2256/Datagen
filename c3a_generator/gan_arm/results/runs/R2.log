@@ -1,0 +1,58 @@
+[      8s] misleading-3: train 6952 test 1795, C3A model fitted
+[      9s]   loaded /home/user/gan_cache/misleading-3_plain_s0.pt
+[     43s]   misleading-3 s0 gan_plain: F1 82.4 kept 10522 (35s)
+[     43s]   loaded /home/user/gan_cache/misleading-3_disent_s0.pt
+[     85s]   misleading-3 s0 gan_disent: F1 84.6 kept 11499 (42s)
+[     85s]   loaded /home/user/gan_cache/misleading-3_plain_s1.pt
+[    116s]   misleading-3 s1 gan_plain: F1 81.8 kept 10186 (32s)
+[    117s]   loaded /home/user/gan_cache/misleading-3_disent_s1.pt
+[    155s]   misleading-3 s1 gan_disent: F1 84.1 kept 8968 (39s)
+[    156s]   loaded /home/user/gan_cache/misleading-3_plain_s2.pt
+[    186s]   misleading-3 s2 gan_plain: F1 84.2 kept 7663 (31s)
+[    186s]   loaded /home/user/gan_cache/misleading-3_disent_s2.pt
+[    223s]   misleading-3 s2 gan_disent: F1 86.4 kept 10596 (37s)
+[    223s] misleading-3 done in 221s
+[    229s] misleading-4: train 6954 test 1793, C3A model fitted
+[    229s]   loaded /home/user/gan_cache/misleading-4_plain_s0.pt
+[    261s]   misleading-4 s0 gan_plain: F1 98.5 kept 8546 (32s)
+[    261s]   loaded /home/user/gan_cache/misleading-4_disent_s0.pt
+[    289s]   misleading-4 s0 gan_disent: F1 98.9 kept 11458 (28s)
+[    289s]   loaded /home/user/gan_cache/misleading-4_plain_s1.pt
+[    313s]   misleading-4 s1 gan_plain: F1 98.3 kept 9491 (23s)
+[    313s]   loaded /home/user/gan_cache/misleading-4_disent_s1.pt
+[    338s]   misleading-4 s1 gan_disent: F1 99.3 kept 10339 (25s)
+[    338s]   loaded /home/user/gan_cache/misleading-4_plain_s2.pt
+[    360s]   misleading-4 s2 gan_plain: F1 98.4 kept 8470 (23s)
+[    360s]   loaded /home/user/gan_cache/misleading-4_disent_s2.pt
+[    387s]   misleading-4 s2 gan_disent: F1 99.2 kept 12340 (27s)
+[    387s] misleading-4 done in 164s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | misleading-3 | misleading-4 | LOLO mean | seeds |
+|---|---|---|---|---|
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                                                       |   pass_rate |   baseline_gas_leak_f1 |
+|:----------------------------------------------------------|------------:|-----------------------:|
+| real + cGAN (plain) [response features]                   |        65.8 |                    nan |
+| real + cGAN (routed + date adversary) [response features] |        78.1 |                    nan |
+
+[      6s] lolo-L6: train 7251 test 1496, C3A model fitted
+[      7s]   loaded /home/user/gan_cache/lolo-L6_plain_s0.pt
+[     33s]   lolo-L6 s0 gan_plain: F1 92.8 kept 11058 (27s)
+[     33s]   loaded /home/user/gan_cache/lolo-L6_disent_s0.pt
+[     58s]   lolo-L6 s0 gan_disent: F1 92.9 kept 11261 (25s)
+[     58s] lolo-L6 done in 57s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | lolo-L6 | misleading-3 | misleading-4 | LOLO mean | seeds |
+|---|---|---|---|---|---|
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                                                       |   pass_rate |   baseline_gas_leak_f1 |
+|:----------------------------------------------------------|------------:|-----------------------:|
+| real + cGAN (plain) [response features]                   |        67.3 |                    nan |
+| real + cGAN (routed + date adversary) [response features] |        78.1 |                    nan |
+

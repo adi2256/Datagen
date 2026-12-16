@@ -1,0 +1,12 @@
+split,date_oracle_acc,date_oracle_macro_f1,test_sessions
+lolo-L1,0.6179024716098864,0.5355179128541218,Ammonia/L1;Benzene/L1;CO/L1;Methane/L1;Toluene/L1
+lolo-L2,0.7649842271293376,0.733630289532294,Ammonia/L2;Benzene/L2;CO/L2;Methane/L2;Toluene/L2
+lolo-L3,0.8005354752342704,0.7215545160129543,Ammonia/L3;Benzene/L3;CO/L3;Methane/L3;Toluene/L3
+lolo-L4,0.6,0.5,Ammonia/L4;Benzene/L4;CO/L4;Methane/L4;Toluene/L4
+lolo-L5,0.599195710455764,0.5290215588723052,Ammonia/L5;Benzene/L5;CO/L5;Methane/L5;Toluene/L5
+lolo-L6,0.6009358288770054,0.4669646182495344,Ammonia/L6;Benzene/L6;CO/L6;Methane/L6;Toluene/L6
+timeblock,0.4408127208480565,0.3305279621214446,Ammonia/L3;Ammonia/L4;CO/L2;CO/L3;CO/L4;Toluene/L1;Toluene/L2;Toluene/L3;Toluene/L4
+misleading-1,0.2084726867335563,0.2448547697242414,Ammonia/L1;CO/L3;CO/L5;Toluene/L1;Toluene/L5;Toluene/L6
+misleading-2,0.1355841371918542,0.1469104308390022,Ammonia/L5;CO/L2;CO/L3;CO/L6;Toluene/L2;Toluene/L4;Toluene/L6
+misleading-3,0.0623955431754874,0.0571282836011221,Ammonia/L1;Ammonia/L3;Benzene/L5;Benzene/L6;Toluene/L1;Toluene/L2
+misleading-4,0.139431121026213,0.1337305960091994,Ammonia/L1;Ammonia/L6;CO/L4;Toluene/L2;Toluene/L3;Toluene/L5

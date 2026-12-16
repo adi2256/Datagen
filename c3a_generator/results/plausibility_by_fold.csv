@@ -1,0 +1,22 @@
+split,arm,generated,pass_rate
+leave-L1-out,real + C3A counterfactual (drift+ventilation),14500,0.7663448275862069
+leave-L1-out,real + C3A counterfactual (drift only),14500,0.7629655172413793
+leave-L1-out,real + C3A counterfactual (ventilation only),14500,0.7750344827586206
+leave-L2-out,real + C3A counterfactual (drift+ventilation),14958,0.8188260462628694
+leave-L2-out,real + C3A counterfactual (drift only),14958,0.813210322235593
+leave-L2-out,real + C3A counterfactual (ventilation only),14958,0.8008423586040915
+leave-L3-out,real + C3A counterfactual (drift+ventilation),14506,0.8142148076657935
+leave-L3-out,real + C3A counterfactual (drift only),14506,0.8090445332965669
+leave-L3-out,real + C3A counterfactual (ventilation only),14506,0.8038742589273404
+leave-L4-out,real + C3A counterfactual (drift+ventilation),14494,0.8302745963847109
+leave-L4-out,real + C3A counterfactual (drift only),14494,0.8213743618048848
+leave-L4-out,real + C3A counterfactual (ventilation only),14494,0.8148199254864081
+leave-L5-out,real + C3A counterfactual (drift+ventilation),14510,0.8157822191592006
+leave-L5-out,real + C3A counterfactual (drift only),14510,0.806064782908339
+leave-L5-out,real + C3A counterfactual (ventilation only),14510,0.8051688490696072
+leave-L6-out,real + C3A counterfactual (drift+ventilation),14502,0.7928561577713419
+leave-L6-out,real + C3A counterfactual (drift only),14502,0.7841677010067577
+leave-L6-out,real + C3A counterfactual (ventilation only),14502,0.7870638532616191
+time-block (30 May-13 Jun 2011),real + C3A counterfactual (drift+ventilation),10426,0.8275465183195857
+time-block (30 May-13 Jun 2011),real + C3A counterfactual (drift only),12966,0.8226129878142835
+time-block (30 May-13 Jun 2011),real + C3A counterfactual (ventilation only),10474,0.823754057666603

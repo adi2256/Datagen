@@ -1,0 +1,247 @@
+[      6s] timeblock: train 6483 test 2264, C3A model fitted
+[     54s]     gan[plain s0] {'it': 250, 'lD': 1.2740862369537354, 'lG': 0.979581356048584, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 42}
+[     95s]     gan[plain s0] {'it': 500, 'lD': 1.030456781387329, 'lG': 1.627532720565796, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 83}
+[    135s]     gan[plain s0] {'it': 750, 'lD': 0.8890030384063721, 'lG': 1.485315203666687, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 123}
+[    174s]     gan[plain s0] {'it': 1000, 'lD': 0.5798499584197998, 'lG': 1.343580722808838, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 162}
+[    213s]     gan[plain s0] {'it': 1250, 'lD': 0.5286394953727722, 'lG': 1.2801132202148438, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 201}
+[    252s]     gan[plain s0] {'it': 1500, 'lD': 0.3428194224834442, 'lG': 1.7002944946289062, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 240}
+[    292s]     gan[plain s0] {'it': 1750, 'lD': 0.28719958662986755, 'lG': 2.3490002155303955, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 280}
+[    332s]     gan[plain s0] {'it': 2000, 'lD': 0.14328354597091675, 'lG': 1.9858369827270508, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 320}
+[    366s]   timeblock s0 gan_plain: F1 93.5 kept 7723 (360s)
+[    412s]     gan[plain s1] {'it': 250, 'lD': 0.853561282157898, 'lG': 0.7726268172264099, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 44}
+[    454s]     gan[plain s1] {'it': 500, 'lD': 1.0460675954818726, 'lG': 1.2176698446273804, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 87}
+[    495s]     gan[plain s1] {'it': 750, 'lD': 0.975486159324646, 'lG': 1.327305793762207, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 127}
+[    533s]     gan[plain s1] {'it': 1000, 'lD': 0.7526715993881226, 'lG': 0.5905625224113464, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 166}
+[    572s]     gan[plain s1] {'it': 1250, 'lD': 0.6899399757385254, 'lG': 0.19858881831169128, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 205}
+[    611s]     gan[plain s1] {'it': 1500, 'lD': 0.7170934081077576, 'lG': 1.5906641483306885, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 243}
+[    650s]     gan[plain s1] {'it': 1750, 'lD': 0.6420820951461792, 'lG': 2.04392671585083, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 283}
+[    689s]     gan[plain s1] {'it': 2000, 'lD': 0.2559424340724945, 'lG': 1.3806980848312378, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 322}
+[    726s]   timeblock s1 gan_plain: F1 97.6 kept 9372 (360s)
+[    767s]     gan[plain s2] {'it': 250, 'lD': 1.1514129638671875, 'lG': 1.2706371545791626, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 39}
+[    806s]     gan[plain s2] {'it': 500, 'lD': 0.5590277910232544, 'lG': 1.6270101070404053, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 79}
+[    848s]     gan[plain s2] {'it': 750, 'lD': 0.6015459299087524, 'lG': 1.067574143409729, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 121}
+[    898s]     gan[plain s2] {'it': 1000, 'lD': 0.6134244203567505, 'lG': 1.3319483995437622, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 171}
+[    943s]     gan[plain s2] {'it': 1250, 'lD': 0.6637042760848999, 'lG': 1.2049752473831177, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 216}
+[    985s]     gan[plain s2] {'it': 1500, 'lD': 0.3363548815250397, 'lG': 1.30263090133667, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 257}
+[   1024s]     gan[plain s2] {'it': 1750, 'lD': 0.3466121554374695, 'lG': 1.912332534790039, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 296}
+[   1062s]     gan[plain s2] {'it': 2000, 'lD': 0.26346340775489807, 'lG': 2.2141289710998535, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 334}
+[   1096s]   timeblock s2 gan_plain: F1 89.7 kept 6779 (370s)
+[   1096s] timeblock done in 1095s
+[   1105s] misleading-1: train 6953 test 1794, C3A model fitted
+[   1147s]     gan[plain s0] {'it': 250, 'lD': 2.1042983531951904, 'lG': 0.7268623113632202, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 40}
+[   1192s]     gan[plain s0] {'it': 500, 'lD': 1.2304548025131226, 'lG': 1.478684902191162, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 85}
+[   1241s]     gan[plain s0] {'it': 750, 'lD': 1.0296794176101685, 'lG': 1.3637046813964844, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 134}
+[   1288s]     gan[plain s0] {'it': 1000, 'lD': 0.7449413537979126, 'lG': 0.8311406970024109, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 182}
+[   1334s]     gan[plain s0] {'it': 1250, 'lD': 0.7842471599578857, 'lG': 0.5030354261398315, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 227}
+[   1377s]     gan[plain s0] {'it': 1500, 'lD': 0.7234300374984741, 'lG': 1.338735818862915, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 270}
+[   1419s]     gan[plain s0] {'it': 1750, 'lD': 0.5933223366737366, 'lG': 0.9083478450775146, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 312}
+[   1459s]     gan[plain s0] {'it': 2000, 'lD': 0.3185151219367981, 'lG': 1.5669713020324707, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 352}
+[   1498s]   misleading-1 s0 gan_plain: F1 83.6 kept 11056 (393s)
+[   1544s]     gan[plain s1] {'it': 250, 'lD': 1.3344529867172241, 'lG': 0.24300307035446167, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 43}
+[   1585s]     gan[plain s1] {'it': 500, 'lD': 1.036440372467041, 'lG': 1.0847082138061523, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 85}
+[   1624s]     gan[plain s1] {'it': 750, 'lD': 0.6294999122619629, 'lG': 1.1384141445159912, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 124}
+[   1663s]     gan[plain s1] {'it': 1000, 'lD': 0.7690895795822144, 'lG': 1.4562290906906128, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 162}
+[   1701s]     gan[plain s1] {'it': 1250, 'lD': 0.9577915072441101, 'lG': 1.1455422639846802, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 201}
+[   1740s]     gan[plain s1] {'it': 1500, 'lD': 0.5562650561332703, 'lG': 1.5944641828536987, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 240}
+[   1780s]     gan[plain s1] {'it': 1750, 'lD': 0.5363337993621826, 'lG': 1.9440679550170898, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 279}
+[   1821s]     gan[plain s1] {'it': 2000, 'lD': 0.46346935629844666, 'lG': 1.0487737655639648, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 320}
+[   1857s]   misleading-1 s1 gan_plain: F1 77.8 kept 11960 (359s)
+[   1898s]     gan[plain s2] {'it': 250, 'lD': 1.2844841480255127, 'lG': 1.5067358016967773, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 39}
+[   1936s]     gan[plain s2] {'it': 500, 'lD': 0.9200199842453003, 'lG': 0.6226024627685547, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 77}
+[   1974s]     gan[plain s2] {'it': 750, 'lD': 0.9214075803756714, 'lG': 0.010293150320649147, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 115}
+[   2013s]     gan[plain s2] {'it': 1000, 'lD': 0.9175302386283875, 'lG': 0.6431553959846497, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 154}
+[   2052s]     gan[plain s2] {'it': 1250, 'lD': 0.8036535978317261, 'lG': 1.5862044095993042, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 193}
+[   2094s]     gan[plain s2] {'it': 1500, 'lD': 0.4627033770084381, 'lG': 1.5066086053848267, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 235}
+[   2136s]     gan[plain s2] {'it': 1750, 'lD': 0.4164336621761322, 'lG': 1.2761214971542358, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 277}
+[   2178s]     gan[plain s2] {'it': 2000, 'lD': 0.32601654529571533, 'lG': 1.4092934131622314, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 319}
+[   2215s]   misleading-1 s2 gan_plain: F1 74.1 kept 9915 (358s)
+[   2215s] misleading-1 done in 1118s
+[   2223s] misleading-2: train 6881 test 1866, C3A model fitted
+[   2267s]     gan[plain s0] {'it': 250, 'lD': 1.3236255645751953, 'lG': 0.003590696956962347, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 43}
+[   2313s]     gan[plain s0] {'it': 500, 'lD': 0.8809404373168945, 'lG': 1.3421872854232788, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 89}
+[   2355s]     gan[plain s0] {'it': 750, 'lD': 0.9606555700302124, 'lG': 0.7823368310928345, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 130}
+[   2395s]     gan[plain s0] {'it': 1000, 'lD': 0.6254994869232178, 'lG': 0.9581799507141113, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 171}
+[   2435s]     gan[plain s0] {'it': 1250, 'lD': 0.5489811897277832, 'lG': 1.221016764640808, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 210}
+[   2474s]     gan[plain s0] {'it': 1500, 'lD': 0.5037581920623779, 'lG': 1.7897759675979614, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 250}
+[   2513s]     gan[plain s0] {'it': 1750, 'lD': 0.21738865971565247, 'lG': 1.806739330291748, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 288}
+[   2552s]     gan[plain s0] {'it': 2000, 'lD': 0.17147338390350342, 'lG': 1.6475766897201538, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 328}
+[   2587s]   misleading-2 s0 gan_plain: F1 93.3 kept 10273 (364s)
+[   2628s]     gan[plain s1] {'it': 250, 'lD': 1.222504734992981, 'lG': 0.25454235076904297, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 38}
+[   2667s]     gan[plain s1] {'it': 500, 'lD': 0.7710710763931274, 'lG': 1.3511041402816772, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 78}
+[   2707s]     gan[plain s1] {'it': 750, 'lD': 0.6466891765594482, 'lG': 1.155429482460022, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 118}
+[   2746s]     gan[plain s1] {'it': 1000, 'lD': 0.7546386122703552, 'lG': 1.4489103555679321, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 157}
+[   2786s]     gan[plain s1] {'it': 1250, 'lD': 0.5726987719535828, 'lG': 1.7164112329483032, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 196}
+[   2829s]     gan[plain s1] {'it': 1500, 'lD': 0.47768354415893555, 'lG': 1.860299825668335, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 240}
+[   2868s]     gan[plain s1] {'it': 1750, 'lD': 0.07815368473529816, 'lG': 1.4139138460159302, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 279}
+[   2907s]     gan[plain s1] {'it': 2000, 'lD': 0.24349139630794525, 'lG': 2.0081608295440674, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 318}
+[   2943s]   misleading-2 s1 gan_plain: F1 94.6 kept 8096 (356s)
+[   2986s]     gan[plain s2] {'it': 250, 'lD': 1.1410406827926636, 'lG': -0.005851095542311668, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 41}
+[   3027s]     gan[plain s2] {'it': 500, 'lD': 1.0167427062988281, 'lG': 1.4438388347625732, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 82}
+[   3065s]     gan[plain s2] {'it': 750, 'lD': 0.7909517288208008, 'lG': 1.078115701675415, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 120}
+[   3103s]     gan[plain s2] {'it': 1000, 'lD': 0.6324021220207214, 'lG': 1.325774073600769, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 159}
+[   3142s]     gan[plain s2] {'it': 1250, 'lD': 0.3612312376499176, 'lG': 1.3398147821426392, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 197}
+[   3181s]     gan[plain s2] {'it': 1500, 'lD': 0.25459718704223633, 'lG': 1.2103277444839478, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 236}
+[   3220s]     gan[plain s2] {'it': 1750, 'lD': 0.2013828307390213, 'lG': 1.5270442962646484, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 275}
+[   3257s]     gan[plain s2] {'it': 2000, 'lD': 0.20207878947257996, 'lG': 1.9699840545654297, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 313}
+[   3294s]   misleading-2 s2 gan_plain: F1 90.3 kept 10863 (351s)
+[   3294s] misleading-2 done in 1079s
+[   3302s] misleading-3: train 6952 test 1795, C3A model fitted
+[   3341s]     gan[plain s0] {'it': 250, 'lD': 0.42944464087486267, 'lG': 2.146541118621826, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 38}
+[   3380s]     gan[plain s0] {'it': 500, 'lD': 0.9630162715911865, 'lG': 0.9636781215667725, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 77}
+[   3418s]     gan[plain s0] {'it': 750, 'lD': 0.9866735935211182, 'lG': 0.2007579207420349, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 115}
+[   3455s]     gan[plain s0] {'it': 1000, 'lD': 0.7669116258621216, 'lG': 0.4792984127998352, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 152}
+[   3492s]     gan[plain s0] {'it': 1250, 'lD': 0.5412884950637817, 'lG': 2.063577651977539, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 189}
+[   3530s]     gan[plain s0] {'it': 1500, 'lD': 0.3528357446193695, 'lG': 1.8104519844055176, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 227}
+[   3568s]     gan[plain s0] {'it': 1750, 'lD': 0.2783375680446625, 'lG': 0.8987948298454285, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 265}
+[   3606s]     gan[plain s0] {'it': 2000, 'lD': 0.21726112067699432, 'lG': 2.2968204021453857, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 303}
+[   3641s]   misleading-3 s0 gan_plain: F1 87.7 kept 10522 (340s)
+[   3681s]     gan[plain s1] {'it': 250, 'lD': 1.4122719764709473, 'lG': 1.13713800907135, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 38}
+[   3718s]     gan[plain s1] {'it': 500, 'lD': 0.9181517958641052, 'lG': 1.1688488721847534, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 75}
+[   3756s]     gan[plain s1] {'it': 750, 'lD': 1.130671739578247, 'lG': 1.2208609580993652, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 113}
+[   3794s]     gan[plain s1] {'it': 1000, 'lD': 0.9185777902603149, 'lG': 1.149146556854248, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 150}
+[   3831s]     gan[plain s1] {'it': 1250, 'lD': 0.5935619473457336, 'lG': 0.7856528759002686, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 187}
+[   3868s]     gan[plain s1] {'it': 1500, 'lD': 0.3033812642097473, 'lG': 1.0059452056884766, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 225}
+[   3905s]     gan[plain s1] {'it': 1750, 'lD': 0.5267759561538696, 'lG': 0.8160015940666199, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 262}
+[   3943s]     gan[plain s1] {'it': 2000, 'lD': 0.19979357719421387, 'lG': 2.201667547225952, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 299}
+[   3976s]   misleading-3 s1 gan_plain: F1 83.6 kept 10186 (334s)
+[   4015s]     gan[plain s2] {'it': 250, 'lD': 0.6100577116012573, 'lG': 1.0821795463562012, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 38}
+[   4051s]     gan[plain s2] {'it': 500, 'lD': 0.9291901588439941, 'lG': 1.2889726161956787, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 74}
+[   4088s]     gan[plain s2] {'it': 750, 'lD': 1.140763759613037, 'lG': 1.2504775524139404, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 111}
+[   4126s]     gan[plain s2] {'it': 1000, 'lD': 0.9995623230934143, 'lG': 0.6475896835327148, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 148}
+[   4163s]     gan[plain s2] {'it': 1250, 'lD': 0.6080919504165649, 'lG': 2.311218738555908, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 185}
+[   4200s]     gan[plain s2] {'it': 1500, 'lD': 0.39801865816116333, 'lG': 2.1110405921936035, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 223}
+[   4239s]     gan[plain s2] {'it': 1750, 'lD': 0.40972745418548584, 'lG': 0.990716278553009, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 261}
+[   4278s]     gan[plain s2] {'it': 2000, 'lD': 0.26051437854766846, 'lG': 2.0583393573760986, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 300}
+[   4309s]   misleading-3 s2 gan_plain: F1 89.8 kept 7663 (334s)
+[   4309s] misleading-3 done in 1016s
+[   4316s] misleading-4: train 6954 test 1793, C3A model fitted
+[   4355s]     gan[plain s0] {'it': 250, 'lD': 1.2904607057571411, 'lG': 0.4382719397544861, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 37}
+[   4393s]     gan[plain s0] {'it': 500, 'lD': 0.9502967596054077, 'lG': 0.2574297785758972, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 76}
+[   4432s]     gan[plain s0] {'it': 750, 'lD': 0.6831063032150269, 'lG': 0.6941488981246948, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 115}
+[   4471s]     gan[plain s0] {'it': 1000, 'lD': 0.6922543048858643, 'lG': 1.492214560508728, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 154}
+[   4510s]     gan[plain s0] {'it': 1250, 'lD': 0.6531970500946045, 'lG': 1.3307840824127197, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 193}
+[   4549s]     gan[plain s0] {'it': 1500, 'lD': 0.2866327464580536, 'lG': 0.7990231513977051, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 231}
+[   4587s]     gan[plain s0] {'it': 1750, 'lD': 0.22508057951927185, 'lG': 2.2905871868133545, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 270}
+[   4630s]     gan[plain s0] {'it': 2000, 'lD': 0.11399947851896286, 'lG': 1.2837580442428589, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 313}
+[   4675s]   misleading-4 s0 gan_plain: F1 99.6 kept 8546 (359s)
+[   4724s]     gan[plain s1] {'it': 250, 'lD': 0.9264609813690186, 'lG': 1.1109369993209839, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 46}
+[   4768s]     gan[plain s1] {'it': 500, 'lD': 0.8695473074913025, 'lG': 0.6496896147727966, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 90}
+[   4811s]     gan[plain s1] {'it': 750, 'lD': 1.1722630262374878, 'lG': 1.8544195890426636, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 133}
+[   4854s]     gan[plain s1] {'it': 1000, 'lD': 0.842378556728363, 'lG': 0.16494056582450867, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 176}
+[   4895s]     gan[plain s1] {'it': 1250, 'lD': 0.9459716081619263, 'lG': 0.5994666814804077, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 218}
+[   4935s]     gan[plain s1] {'it': 1500, 'lD': 0.29165711998939514, 'lG': 0.8831396102905273, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 257}
+[   4978s]     gan[plain s1] {'it': 1750, 'lD': 0.2857408821582794, 'lG': 2.2830302715301514, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 300}
+[   5017s]     gan[plain s1] {'it': 2000, 'lD': 0.20216456055641174, 'lG': 1.5758187770843506, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 340}
+[   5061s]   misleading-4 s1 gan_plain: F1 99.3 kept 9491 (386s)
+[   5104s]     gan[plain s2] {'it': 250, 'lD': 1.0134963989257812, 'lG': 0.4573562443256378, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 41}
+[   5142s]     gan[plain s2] {'it': 500, 'lD': 0.9837184548377991, 'lG': 1.0143425464630127, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 78}
+[   5181s]     gan[plain s2] {'it': 750, 'lD': 0.621748149394989, 'lG': 1.4516656398773193, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 118}
+[   5220s]     gan[plain s2] {'it': 1000, 'lD': 0.6846508979797363, 'lG': 1.386679768562317, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 156}
+[   5258s]     gan[plain s2] {'it': 1250, 'lD': 0.9311813116073608, 'lG': 1.7471462488174438, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 194}
+[   5297s]     gan[plain s2] {'it': 1500, 'lD': 0.28433728218078613, 'lG': 1.4257720708847046, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 234}
+[   5336s]     gan[plain s2] {'it': 1750, 'lD': 0.18593844771385193, 'lG': 1.860107660293579, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 273}
+[   5376s]     gan[plain s2] {'it': 2000, 'lD': 0.27645760774612427, 'lG': 1.3461719751358032, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 313}
+[   5417s]   misleading-4 s2 gan_plain: F1 99.2 kept 8470 (356s)
+[   5417s] misleading-4 done in 1108s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | timeblock | misleading-1 | misleading-2 | misleading-3 | misleading-4 | LOLO mean | seeds |
+|---|---|---|---|---|---|---|---|
+| real + cGAN (plain) | 93.6 ± 3.9 | 78.5 ± 4.7 | 92.7 ± 2.2 | 87.0 ± 3.1 | 99.3 ± 0.2 | - | 3 |
+
+Per-class F1 (%) on the time-block split, mean over seeds:
+
+| arm                 |   Ammonia_10000 |   CO_4000 |   Toluene_200 |
+|:--------------------|----------------:|----------:|--------------:|
+| real + cGAN (plain) |            99.7 |      95.4 |          85.7 |
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                 |   pass_rate |   baseline_gas_leak_f1 |
+|:--------------------|------------:|-----------------------:|
+| real + cGAN (plain) |        68.5 |                   97.9 |
+
+[      8s] lolo-L1: train 7250 test 1497, C3A model fitted
+[     58s]     gan[plain s0] {'it': 250, 'lD': 0.9520233869552612, 'lG': 0.2690322697162628, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 42}
+[    101s]     gan[plain s0] {'it': 500, 'lD': 0.8454586267471313, 'lG': 0.8258219957351685, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 85}
+[    155s]     gan[plain s0] {'it': 750, 'lD': 1.0718282461166382, 'lG': 0.28904178738594055, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 140}
+[    663s]     gan[plain s0] {'it': 1000, 'lD': 0.8735901117324829, 'lG': 1.443034052848816, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 648}
+[    823s]     gan[plain s0] {'it': 1250, 'lD': 0.5655245780944824, 'lG': 0.6624132394790649, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 807}
+[   1448s]     gan[plain s0] {'it': 1500, 'lD': 0.6072075366973877, 'lG': 1.350393295288086, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 1432}
+[   1857s]     gan[plain s0] {'it': 1750, 'lD': 0.608637273311615, 'lG': 1.6684620380401611, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 1841}
+[   2289s]     gan[plain s0] {'it': 2000, 'lD': 0.5743209719657898, 'lG': 0.606061577796936, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 2274}
+[   2376s]   lolo-L1 s0 gan_plain: F1 74.6 kept 8492 (2368s)
+[   2376s] lolo-L1 done in 2376s
+[   2387s] lolo-L2: train 7479 test 1268, C3A model fitted
+[   2719s]     gan[plain s0] {'it': 250, 'lD': 0.9187644124031067, 'lG': 1.4031825065612793, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 329}
+[   2815s]     gan[plain s0] {'it': 500, 'lD': 1.0108201503753662, 'lG': 0.08070369809865952, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 425}
+[   2912s]     gan[plain s0] {'it': 750, 'lD': 0.9818711280822754, 'lG': 0.46884071826934814, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 523}
+[   3010s]     gan[plain s0] {'it': 1000, 'lD': 1.0811104774475098, 'lG': 1.270661473274231, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 620}
+[   3121s]     gan[plain s0] {'it': 1250, 'lD': 0.6924731731414795, 'lG': 0.36713942885398865, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 731}
+[   3227s]     gan[plain s0] {'it': 1500, 'lD': 0.3884469270706177, 'lG': 1.0968159437179565, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 837}
+[   3329s]     gan[plain s0] {'it': 1750, 'lD': 0.23005448281764984, 'lG': 1.4118740558624268, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 940}
+[   3433s]     gan[plain s0] {'it': 2000, 'lD': 0.22949765622615814, 'lG': 2.5805680751800537, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 1043}
+[   3486s]   lolo-L2 s0 gan_plain: F1 97.3 kept 9674 (1098s)
+[   3486s] lolo-L2 done in 1110s
+[   3492s] lolo-L3: train 7253 test 1494, C3A model fitted
+[   3595s]     gan[plain s0] {'it': 250, 'lD': 1.132591962814331, 'lG': 0.9248476028442383, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 102}
+[   3701s]     gan[plain s0] {'it': 500, 'lD': 0.8517813086509705, 'lG': 1.668277382850647, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 208}
+[   3807s]     gan[plain s0] {'it': 750, 'lD': 0.790268063545227, 'lG': 0.941083550453186, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 313}
+[   3911s]     gan[plain s0] {'it': 1000, 'lD': 0.6408194303512573, 'lG': 1.1018755435943604, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 418}
+[   4013s]     gan[plain s0] {'it': 1250, 'lD': 0.39081263542175293, 'lG': 1.2485257387161255, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 519}
+[   4119s]     gan[plain s0] {'it': 1500, 'lD': 0.22810098528862, 'lG': 1.4147475957870483, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 625}
+[   4222s]     gan[plain s0] {'it': 1750, 'lD': 0.7128410339355469, 'lG': 2.546243667602539, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 729}
+[   4324s]     gan[plain s0] {'it': 2000, 'lD': 0.25298964977264404, 'lG': 2.1967222690582275, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 831}
+[   4373s]   lolo-L3 s0 gan_plain: F1 97.9 kept 8439 (881s)
+[   4373s] lolo-L3 done in 887s
+[   4379s] lolo-L4: train 7247 test 1500, C3A model fitted
+[   4479s]     gan[plain s0] {'it': 250, 'lD': 0.9721547365188599, 'lG': 1.3643792867660522, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 99}
+[   4537s]     gan[plain s0] {'it': 500, 'lD': 0.8062311410903931, 'lG': 0.7418382167816162, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 157}
+[   4572s]     gan[plain s0] {'it': 750, 'lD': 0.9929379224777222, 'lG': 0.4604969918727875, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 192}
+[   4608s]     gan[plain s0] {'it': 1000, 'lD': 0.8570062518119812, 'lG': 0.6796636581420898, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 227}
+[   4642s]     gan[plain s0] {'it': 1250, 'lD': 0.6896497011184692, 'lG': 1.3303210735321045, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 262}
+[   4677s]     gan[plain s0] {'it': 1500, 'lD': 0.32133805751800537, 'lG': 0.7507592439651489, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 297}
+[   4713s]     gan[plain s0] {'it': 1750, 'lD': 0.35223495960235596, 'lG': 1.0356754064559937, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 333}
+[   4749s]     gan[plain s0] {'it': 2000, 'lD': 0.5291417837142944, 'lG': 0.8618064522743225, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 369}
+[   4781s]   lolo-L4 s0 gan_plain: F1 98.4 kept 9540 (402s)
+[   4781s] lolo-L4 done in 408s
+[   4787s] lolo-L5: train 7255 test 1492, C3A model fitted
+[   4838s]     gan[plain s0] {'it': 250, 'lD': 1.0040440559387207, 'lG': 0.3503176271915436, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 50}
+[   4927s]     gan[plain s0] {'it': 500, 'lD': 0.917513370513916, 'lG': 0.7347085475921631, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 139}
+[   5017s]     gan[plain s0] {'it': 750, 'lD': 0.8999760150909424, 'lG': 1.562758445739746, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 229}
+[   5112s]     gan[plain s0] {'it': 1000, 'lD': 0.9869877099990845, 'lG': 1.5374548435211182, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 324}
+[   5204s]     gan[plain s0] {'it': 1250, 'lD': 0.793145477771759, 'lG': 0.16840793192386627, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 416}
+[   5247s]     gan[plain s0] {'it': 1500, 'lD': 0.5538785457611084, 'lG': 1.8612608909606934, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 459}
+[   5285s]     gan[plain s0] {'it': 1750, 'lD': 0.49087488651275635, 'lG': 1.6345559358596802, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 498}
+[   5324s]     gan[plain s0] {'it': 2000, 'lD': 0.22251376509666443, 'lG': 1.860326886177063, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 537}
+[   5357s]   lolo-L5 s0 gan_plain: F1 99.6 kept 9896 (570s)
+[   5357s] lolo-L5 done in 576s
+[   5363s] lolo-L6: train 7251 test 1496, C3A model fitted
+[   5402s]     gan[plain s0] {'it': 250, 'lD': 0.870616614818573, 'lG': 1.7682604789733887, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 38}
+[   6060s]     gan[plain s0] {'it': 500, 'lD': 0.8196817636489868, 'lG': 1.605271339416504, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 696}
+[   6244s]     gan[plain s0] {'it': 750, 'lD': 0.6380670070648193, 'lG': 1.337362289428711, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 880}
+[   6288s]     gan[plain s0] {'it': 1000, 'lD': 0.7506846189498901, 'lG': 1.7167760133743286, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 923}
+[   6333s]     gan[plain s0] {'it': 1250, 'lD': 0.6600228548049927, 'lG': 0.9631661772727966, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 968}
+[   6384s]     gan[plain s0] {'it': 1500, 'lD': 0.41749992966651917, 'lG': 1.3361879587173462, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 1020}
+[   6430s]     gan[plain s0] {'it': 1750, 'lD': 0.7502304911613464, 'lG': 0.8849760293960571, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 1065}
+[   6472s]     gan[plain s0] {'it': 2000, 'lD': 0.4474840462207794, 'lG': 1.917839765548706, 'kl_uniform': 0.0, 'adv_ce': nan, 'sec': 1108}
+[   6510s]   lolo-L6 s0 gan_plain: F1 89.4 kept 11058 (1147s)
+[   6510s] lolo-L6 done in 1153s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | lolo-L1 | lolo-L2 | lolo-L3 | lolo-L4 | lolo-L5 | lolo-L6 | timeblock | misleading-1 | misleading-2 | misleading-3 | misleading-4 | LOLO mean | seeds |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| real + cGAN (plain) | 74.6 ± 0.0 | 97.3 ± 0.0 | 97.9 ± 0.0 | 98.4 ± 0.0 | 99.6 ± 0.0 | 89.4 ± 0.0 | 93.6 ± 3.9 | 78.5 ± 4.7 | 92.7 ± 2.2 | 87.0 ± 3.1 | 99.3 ± 0.2 | 92.9 ± 0.0 | 3 |
+
+Per-class F1 (%) on the time-block split, mean over seeds:
+
+| arm                 |   Ammonia_10000 |   CO_4000 |   Toluene_200 |
+|:--------------------|----------------:|----------:|--------------:|
+| real + cGAN (plain) |            99.7 |      95.4 |          85.7 |
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                 |   pass_rate |   baseline_gas_leak_f1 |
+|:--------------------|------------:|-----------------------:|
+| real + cGAN (plain) |        67.6 |                     98 |
+

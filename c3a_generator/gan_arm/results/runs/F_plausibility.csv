@@ -1,0 +1,2 @@
+split,arm,seed,generated,pass_rate,top_failures,baseline_gas_leak_f1
+misleading-3,real + cGAN (routed + date adversary),2,13904,0.7620828538550057,comove:min_corr 1954; range:S5 1193; range:S7 857; fingerprint:cos 461; range:S4 389,0.25781902830580433

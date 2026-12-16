@@ -1,0 +1,10 @@
+,macro_f1,macro_f1,acc,acc
+,mean,std,mean,std
+arm,,,,
+real + C3A counterfactual (drift only),0.951,0.08,0.951,0.081
+real + C3A counterfactual (drift+ventilation),0.95,0.083,0.951,0.084
+real + C3A counterfactual (ventilation only),0.906,0.129,0.919,0.114
+real + conventional aug,0.933,0.095,0.937,0.096
+real only,0.939,0.096,0.94,0.098
+real only [baseline features],0.767,0.196,0.781,0.196
+real only [response features],0.94,0.088,0.945,0.084

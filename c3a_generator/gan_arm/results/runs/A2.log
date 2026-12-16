@@ -1,0 +1,57 @@
+[     17s] misleading-2: train 6881 test 1866, C3A model fitted
+[    253s]     gan[disent s2] {'it': 250, 'lD': 0.1839081346988678, 'lG': 1.5929195880889893, 'kl_uniform': 0.034960269927978516, 'adv_ce': 1.5206764936447144, 'sec': 226}
+[    404s]     gan[disent s2] {'it': 500, 'lD': 0.29715627431869507, 'lG': 3.1020960807800293, 'kl_uniform': 0.06373119354248047, 'adv_ce': 1.5301769971847534, 'sec': 376}
+[    547s]     gan[disent s2] {'it': 750, 'lD': 0.12779036164283752, 'lG': 1.724513053894043, 'kl_uniform': 0.09182190895080566, 'adv_ce': 1.5103700160980225, 'sec': 519}
+[    721s]     gan[disent s2] {'it': 1000, 'lD': 0.2771586775779724, 'lG': 3.0173332691192627, 'kl_uniform': 0.08254480361938477, 'adv_ce': 1.5826480388641357, 'sec': 693}
+[    892s]     gan[disent s2] {'it': 1250, 'lD': 0.4687924087047577, 'lG': 2.279224395751953, 'kl_uniform': 0.12475264072418213, 'adv_ce': 1.484605312347412, 'sec': 864}
+[   1056s]     gan[disent s2] {'it': 1500, 'lD': 0.3169049620628357, 'lG': 1.9221217632293701, 'kl_uniform': 0.13991570472717285, 'adv_ce': 1.558388352394104, 'sec': 1029}
+[   1226s]     gan[disent s2] {'it': 1750, 'lD': 0.29307636618614197, 'lG': 1.328708291053772, 'kl_uniform': 0.11180257797241211, 'adv_ce': 1.4893403053283691, 'sec': 1199}
+[   1395s]     gan[disent s2] {'it': 2000, 'lD': 0.23305252194404602, 'lG': 1.5299540758132935, 'kl_uniform': 0.10551202297210693, 'adv_ce': 1.4335317611694336, 'sec': 1368}
+[   1481s]   misleading-2 s2 gan_disent: F1 90.4 kept 9816 (1464s)
+[   1481s] misleading-2 done in 1478s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | misleading-2 | LOLO mean | seeds |
+|---|---|---|---|
+| real + cGAN (routed + date adversary) | 90.4 ± 0.0 | - | 1 |
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                                   |   pass_rate |   baseline_gas_leak_f1 |
+|:--------------------------------------|------------:|-----------------------:|
+| real + cGAN (routed + date adversary) |        71.3 |                   29.1 |
+
+[     12s] misleading-3: train 6952 test 1795, C3A model fitted
+[    191s]     gan[disent s0] {'it': 250, 'lD': 0.8709458112716675, 'lG': 2.7401652336120605, 'kl_uniform': 0.005810379981994629, 'adv_ce': 1.5931110382080078, 'sec': 171}
+[    356s]     gan[disent s0] {'it': 500, 'lD': 0.2369336038827896, 'lG': 2.3810746669769287, 'kl_uniform': 0.025513410568237305, 'adv_ce': 1.5854426622390747, 'sec': 336}
+[    520s]     gan[disent s0] {'it': 750, 'lD': 0.45829838514328003, 'lG': 2.084958553314209, 'kl_uniform': 0.050864338874816895, 'adv_ce': 1.5761899948120117, 'sec': 500}
+[    642s]     gan[disent s0] {'it': 1000, 'lD': 0.4355807304382324, 'lG': 2.3605833053588867, 'kl_uniform': 0.052211761474609375, 'adv_ce': 1.5762089490890503, 'sec': 622}
+[    748s]     gan[disent s0] {'it': 1250, 'lD': 0.10915426909923553, 'lG': 2.1357178688049316, 'kl_uniform': 0.1466294527053833, 'adv_ce': 1.5714670419692993, 'sec': 728}
+[    858s]     gan[disent s0] {'it': 1500, 'lD': 0.15553714334964752, 'lG': 2.4673306941986084, 'kl_uniform': 0.1343674659729004, 'adv_ce': 1.389140009880066, 'sec': 838}
+[    998s]     gan[disent s0] {'it': 1750, 'lD': 0.09179095178842545, 'lG': 2.7147374153137207, 'kl_uniform': 0.11517477035522461, 'adv_ce': 1.4759397506713867, 'sec': 978}
+[   1142s]     gan[disent s0] {'it': 2000, 'lD': 0.18214508891105652, 'lG': 2.7250068187713623, 'kl_uniform': 0.06986141204833984, 'adv_ce': 1.5754003524780273, 'sec': 1122}
+[   1218s]   misleading-3 s0 gan_disent: F1 87.6 kept 11499 (1205s)
+[   1342s]     gan[disent s1] {'it': 250, 'lD': 0.4856853485107422, 'lG': 1.5905210971832275, 'kl_uniform': 0.03190112113952637, 'adv_ce': 1.582895278930664, 'sec': 123}
+[   1457s]     gan[disent s1] {'it': 500, 'lD': 0.18946947157382965, 'lG': 2.0322532653808594, 'kl_uniform': 0.011503338813781738, 'adv_ce': 1.5874781608581543, 'sec': 237}
+[   1570s]     gan[disent s1] {'it': 750, 'lD': 0.002244018018245697, 'lG': 3.14959979057312, 'kl_uniform': 0.005988359451293945, 'adv_ce': 1.5897705554962158, 'sec': 351}
+[   1684s]     gan[disent s1] {'it': 1000, 'lD': 0.00297633558511734, 'lG': 3.529101848602295, 'kl_uniform': 0.025656819343566895, 'adv_ce': 1.5826904773712158, 'sec': 465}
+[   1803s]     gan[disent s1] {'it': 1250, 'lD': 0.29061785340309143, 'lG': 2.402373790740967, 'kl_uniform': 0.11136245727539062, 'adv_ce': 1.5725106000900269, 'sec': 584}
+[   1924s]     gan[disent s1] {'it': 1500, 'lD': 0.2983670234680176, 'lG': 1.453994631767273, 'kl_uniform': 0.070229172706604, 'adv_ce': 1.5513148307800293, 'sec': 705}
+[   2042s]     gan[disent s1] {'it': 1750, 'lD': 0.1986241638660431, 'lG': 2.5577046871185303, 'kl_uniform': 0.10913825035095215, 'adv_ce': 1.5236220359802246, 'sec': 823}
+[   2157s]     gan[disent s1] {'it': 2000, 'lD': 0.31432679295539856, 'lG': 2.7272236347198486, 'kl_uniform': 0.12036848068237305, 'adv_ce': 1.5581209659576416, 'sec': 938}
+[   2213s]   misleading-3 s1 gan_disent: F1 85.7 kept 8968 (995s)
+[   2213s]   loaded /home/user/gan_cache/misleading-3_disent_s2.pt
+[   2270s]   misleading-3 s2 gan_disent: F1 89.0 kept 10596 (57s)
+[   2270s] misleading-3 done in 2267s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | misleading-2 | misleading-3 | LOLO mean | seeds |
+|---|---|---|---|---|
+| real + cGAN (routed + date adversary) | 90.4 ± 0.0 | 87.4 ± 1.7 | - | 3 |
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                                   |   pass_rate |   baseline_gas_leak_f1 |
+|:--------------------------------------|------------:|-----------------------:|
+| real + cGAN (routed + date adversary) |        73.7 |                     27 |
+

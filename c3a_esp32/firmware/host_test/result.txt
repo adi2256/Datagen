@@ -1,0 +1,24 @@
+== c3a host tests, cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+== test_features
+feature test vectors: 48 rows x 32 features
+  max abs error: 1.307e-07 (row 8, feature 27)
+  per group  mean 5.00e-08  last 4.99e-08  slope 5.00e-08  fp 1.31e-07
+reference (warm-up, boot median, EMA): ok
+standardise / quantise: ok
+alarm hysteresis: ok
+RESULT: PASS
+== mlp_ref
+weights: c3a_weights.h (trainer)
+standardisation: c3a_norm.h
+row  0  int8 argmax 0 p=0.996 | float argmax 0 p=1.000
+row  1  int8 argmax 2 p=0.996 | float argmax 2 p=1.000
+row  2  int8 argmax 2 p=0.996 | float argmax 2 p=1.000
+row 22  int8 argmax 5 p=0.996 | float argmax 5 p=1.000
+rows: 48, int8 vs float-shadow argmax agreement: 48/48, max |p_int8 - p_float| = 0.1675
+MACs per inference: 32*32 + 32*16 + 16*6 = 1632 (counted in kernel: 1632)
+parameters: 1632 B int8 weights + 216 B int32 bias
+host x86 time per forward of this C code (-O2, incl. float softmax): 0.479 us
+ESP32 estimate (Xtensa LX6 @ 240 MHz, NOT measured; see README for basis):
+  TFLM reference kernels     8.0-15.0 cycles/MAC -> 13056-24480 cycles = 54.4-102.0 us of MAC work
+  ESP-NN optimised kernels   3.0- 6.0 cycles/MAC ->  4896- 9792 cycles = 20.4-40.8 us of MAC work
+  + TFLM interpreter/op overhead, ~10-30 us per op for 3-5 ops -> total roughly 0.1-0.3 ms

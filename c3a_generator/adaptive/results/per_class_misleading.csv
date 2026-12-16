@@ -1,0 +1,13 @@
+arm,f1_Ammonia_10000,f1_Benzene_200,f1_CO_4000,f1_Methane_1000,f1_Toluene_200
+real only,97.9,72.3,95.9,,71.7
+real + conventional aug,97.8,71.1,95.8,,69.5
+real + static C3A (drift),99.3,79.4,94.2,,79.8
+real + adaptive C3A (random cells),99.3,79.5,94.2,,79.1
+real + adaptive C3A (error),99.1,78.7,93.3,,80.0
+real + adaptive C3A (entropy),99.2,79.1,93.5,,79.4
+real + adaptive C3A (confusion),99.1,77.9,93.9,,80.8
+real only [response features],99.3,81.7,95.4,,83.8
+real + conventional aug [response features],99.3,83.0,95.3,,86.2
+real + static C3A (drift) [response features],99.2,79.3,94.2,,79.6
+real + adaptive C3A (error) [response features],99.1,78.8,93.4,,79.9
+real + adaptive C3A (confusion) [response features],99.1,77.8,94.1,,80.9

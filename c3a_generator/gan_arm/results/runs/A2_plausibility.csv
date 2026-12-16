@@ -1,0 +1,5 @@
+split,arm,seed,generated,pass_rate,top_failures,baseline_gas_leak_f1
+misleading-2,real + cGAN (routed + date adversary),2,13762,0.7132684202877488,comove:min_corr 3012; fingerprint:cos 1561; range:S5 441; range:S7 401; range:S8 390,0.29141711703945167
+misleading-3,real + cGAN (routed + date adversary),0,13904,0.8270281933256617,comove:min_corr 1772; fingerprint:cos 771; range:S4 544; range:S3 433; range:S8 409,0.25863087320682904
+misleading-3,real + cGAN (routed + date adversary),1,13904,0.6449942462600691,comove:min_corr 2894; range:T 2280; fingerprint:cos 1046; range:S4 82; range:S6 10,0.27198308068120447
+misleading-3,real + cGAN (routed + date adversary),2,13904,0.7620828538550057,comove:min_corr 1954; range:S5 1193; range:S7 857; fingerprint:cos 461; range:S4 389,0.25781902830580433

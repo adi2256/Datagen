@@ -1,0 +1,27 @@
+group,arm,seeds,splits,macro_f1,ci95,vs_static,vs_static_ci95,p_paired,splits_used,vs_response_only,vs_response_only_ci95
+Leave one distance out (6),real only,5,6,94.46,0.47,-0.73,0.37,0.005,,,
+Leave one distance out (6),real + conventional aug,5,6,93.71,0.55,-1.48,0.53,0.001,,,
+Leave one distance out (6),real + static C3A (drift),5,6,95.19,0.17,0.0,0.0,,,,
+Leave one distance out (6),real + adaptive C3A (random cells),5,6,94.93,0.18,-0.26,0.21,0.027,,,
+Leave one distance out (6),real + adaptive C3A (error),5,6,94.85,0.36,-0.33,0.43,0.096,,,
+Leave one distance out (6),real + adaptive C3A (entropy),5,6,94.97,0.3,-0.22,0.39,0.197,,,
+Leave one distance out (6),real + adaptive C3A (confusion),5,6,94.66,0.28,-0.53,0.35,0.014,lolo-L1;lolo-L2;lolo-L3;lolo-L4;lolo-L5;lolo-L6,,
+Time block (1),real only,5,1,96.27,0.72,1.88,0.64,0.001,,,
+Time block (1),real + conventional aug,5,1,95.85,0.36,1.47,0.58,0.002,,,
+Time block (1),real + static C3A (drift),5,1,94.39,0.36,0.0,0.0,,,,
+Time block (1),real + adaptive C3A (random cells),5,1,94.97,0.25,0.58,0.47,0.028,,,
+Time block (1),real + adaptive C3A (error),5,1,94.34,0.54,-0.05,0.5,0.788,,,
+Time block (1),real + adaptive C3A (entropy),5,1,94.77,0.57,0.38,0.79,0.249,,,
+Time block (1),real + adaptive C3A (confusion),5,1,94.21,0.47,-0.18,0.43,0.301,timeblock,,
+Date shortcut misleads (4),real only,5,4,86.52,0.44,-3.34,0.6,0.0,,-5.18,0.53
+Date shortcut misleads (4),real + conventional aug,5,4,85.66,0.21,-4.2,0.26,0.0,,-6.04,0.35
+Date shortcut misleads (4),real + static C3A (drift),5,4,89.86,0.2,0.0,0.0,,,-1.84,0.22
+Date shortcut misleads (4),real + adaptive C3A (random cells),5,4,89.63,0.43,-0.23,0.47,0.24,,-2.08,0.51
+Date shortcut misleads (4),real + adaptive C3A (error),5,4,89.6,0.36,-0.26,0.25,0.047,,-2.1,0.43
+Date shortcut misleads (4),real + adaptive C3A (entropy),5,4,89.49,0.34,-0.38,0.48,0.096,,-2.22,0.42
+Date shortcut misleads (4),real + adaptive C3A (confusion),5,4,89.94,0.64,0.08,0.75,0.785,,-1.76,0.73
+Date shortcut misleads (4),real only [response features],5,4,91.7,0.17,1.84,0.22,0.0,,0.0,0.0
+Date shortcut misleads (4),real + conventional aug [response features],5,4,92.6,0.11,2.74,0.12,0.0,,0.9,0.14
+Date shortcut misleads (4),real + static C3A (drift) [response features],5,4,89.78,0.3,-0.09,0.28,0.441,,-1.93,0.3
+Date shortcut misleads (4),real + adaptive C3A (error) [response features],5,4,89.6,0.33,-0.26,0.3,0.07,,-2.1,0.45
+Date shortcut misleads (4),real + adaptive C3A (confusion) [response features],5,4,90.02,0.65,0.16,0.7,0.564,misleading-1;misleading-2;misleading-3;misleading-4,-1.68,0.79

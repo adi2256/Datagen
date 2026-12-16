@@ -1,0 +1,2 @@
+split,arm,seed,macro_f1,acc,n_synth_kept
+misleading-4,real + cGAN (routed + date adversary),0,0.9937822816256947,0.9832682654768544,11458

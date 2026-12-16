@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch        # only for the GAN comparison (c3a_generator/gan_arm)
+tensorflow   # only for the ESP32 model export (c3a_esp32)

@@ -1,0 +1,38 @@
+[     16s] lolo-L1: train 7250 test 1497, C3A model fitted
+[    249s]     gan[disent s0] {'it': 250, 'lD': 0.36097127199172974, 'lG': 1.3263990879058838, 'kl_uniform': 0.0020945072174072266, 'adv_ce': 1.6131165027618408, 'sec': 221}
+[    399s]     gan[disent s0] {'it': 500, 'lD': 0.3874046802520752, 'lG': 1.3183226585388184, 'kl_uniform': 0.04707372188568115, 'adv_ce': 1.5380125045776367, 'sec': 371}
+[    541s]     gan[disent s0] {'it': 750, 'lD': 0.2792694568634033, 'lG': 2.4561922550201416, 'kl_uniform': 0.0793449878692627, 'adv_ce': 1.496129035949707, 'sec': 513}
+[    713s]     gan[disent s0] {'it': 1000, 'lD': 0.7572087049484253, 'lG': 1.0956329107284546, 'kl_uniform': 0.09874129295349121, 'adv_ce': 1.5074529647827148, 'sec': 685}
+[    882s]     gan[disent s0] {'it': 1250, 'lD': 1.0405713319778442, 'lG': 2.8807997703552246, 'kl_uniform': 0.11842238903045654, 'adv_ce': 1.5225396156311035, 'sec': 854}
+[   1046s]     gan[disent s0] {'it': 1500, 'lD': 0.322546124458313, 'lG': 2.619293689727783, 'kl_uniform': 0.12004446983337402, 'adv_ce': 1.4569919109344482, 'sec': 1018}
+[   1213s]     gan[disent s0] {'it': 1750, 'lD': 0.2028442770242691, 'lG': 1.81797456741333, 'kl_uniform': 0.11924886703491211, 'adv_ce': 1.509267807006836, 'sec': 1185}
+[   1387s]     gan[disent s0] {'it': 2000, 'lD': 0.10065072029829025, 'lG': 1.9452601671218872, 'kl_uniform': 0.09452164173126221, 'adv_ce': 1.52310049533844, 'sec': 1359}
+[   1476s]   lolo-L1 s0 gan_disent: F1 78.6 kept 12062 (1459s)
+[   1476s] lolo-L1 done in 1476s
+[   1484s] lolo-L2: train 7479 test 1268, C3A model fitted
+[   1652s]     gan[disent s0] {'it': 250, 'lD': 0.24784299731254578, 'lG': 1.6510542631149292, 'kl_uniform': 0.0008199214935302734, 'adv_ce': 1.6044793128967285, 'sec': 167}
+[   1817s]     gan[disent s0] {'it': 500, 'lD': 0.47543296217918396, 'lG': 1.2690614461898804, 'kl_uniform': 0.04749941825866699, 'adv_ce': 1.5725332498550415, 'sec': 332}
+[   1976s]     gan[disent s0] {'it': 750, 'lD': 0.3763711750507355, 'lG': 1.4056066274642944, 'kl_uniform': 0.04357147216796875, 'adv_ce': 1.503192663192749, 'sec': 491}
+[   2110s]     gan[disent s0] {'it': 1000, 'lD': 0.45792120695114136, 'lG': 2.846191167831421, 'kl_uniform': 0.055936336517333984, 'adv_ce': 1.5347479581832886, 'sec': 625}
+[   2214s]     gan[disent s0] {'it': 1250, 'lD': 0.26194459199905396, 'lG': 0.8771715760231018, 'kl_uniform': 0.056519150733947754, 'adv_ce': 1.5885751247406006, 'sec': 729}
+[   2322s]     gan[disent s0] {'it': 1500, 'lD': 0.2122291773557663, 'lG': 2.0706329345703125, 'kl_uniform': 0.0782698392868042, 'adv_ce': 1.4805881977081299, 'sec': 837}
+[   2451s]     gan[disent s0] {'it': 1750, 'lD': 0.0611247792840004, 'lG': 2.043696880340576, 'kl_uniform': 0.09994220733642578, 'adv_ce': 1.532050609588623, 'sec': 965}
+[   2593s]     gan[disent s0] {'it': 2000, 'lD': 0.0, 'lG': 3.039832592010498, 'kl_uniform': 0.07613742351531982, 'adv_ce': 1.5106544494628906, 'sec': 1108}
+[   2676s]   lolo-L2 s0 gan_disent: F1 93.4 kept 13086 (1192s)
+[   2676s] lolo-L2 done in 1200s
+[   2683s] lolo-L3: train 7253 test 1494, C3A model fitted
+[   2683s]   loaded /home/user/gan_cache/lolo-L3_disent_s0.pt
+[   2754s]   lolo-L3 s0 gan_disent: F1 100.0 kept 10143 (71s)
+[   2754s] lolo-L3 done in 78s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | lolo-L1 | lolo-L2 | lolo-L3 | LOLO mean | seeds |
+|---|---|---|---|---|---|
+| real + cGAN (routed + date adversary) | 78.6 ± 0.0 | 93.4 ± 0.0 | 100.0 ± 0.0 | 90.6 ± 0.0 | 1 |
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                                   |   pass_rate |   baseline_gas_leak_f1 |
+|:--------------------------------------|------------:|-----------------------:|
+| real + cGAN (routed + date adversary) |        80.2 |                   27.8 |
+

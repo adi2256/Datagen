@@ -1,0 +1,22 @@
+split,arm,seed,generated,pass_rate,top_failures,baseline_gas_leak_f1
+timeblock,real + cGAN (plain),0,12966,0.5956347370044732,fingerprint:cos 2550; range:S7 1889; range:S8 1499; range:S5 1251; range:S6 1241,0.9904982100758316
+timeblock,real + cGAN (plain),1,12966,0.7228135122628413,range:S7 1974; range:S8 1925; range:S5 1458; comove:min_corr 984; fingerprint:cos 772,0.9866999610471489
+timeblock,real + cGAN (plain),2,12966,0.5228289372204227,range:S8 3587; jump:S4 3462; range:S5 3271; range:S4 2939; range:S3 2831,0.9779465091837287
+misleading-1,real + cGAN (plain),0,13906,0.7950524953257586,fingerprint:cos 2285; comove:min_corr 1211; range:S4 117; range:S2 23; range:S3 3,0.981920265416392
+misleading-1,real + cGAN (plain),1,13906,0.860060405580325,fingerprint:cos 1435; comove:min_corr 1240; range:S4 442; range:S7 2; range:S2 2,0.9959273005772132
+misleading-1,real + cGAN (plain),2,13906,0.7130015820509132,comove:min_corr 2150; fingerprint:cos 1955; range:S4 625; range:S6 353; range:S8 228,0.9730719282103706
+misleading-2,real + cGAN (plain),0,13762,0.7464758029356198,fingerprint:cos 2297; comove:min_corr 1945; range:S4 392; range:S2 79; range:S6 18,0.9975912427879956
+misleading-2,real + cGAN (plain),1,13762,0.5882865862519983,comove:min_corr 3725; range:S8 2426; fingerprint:cos 2233; range:S5 2224; range:S7 2163,0.9792292782879345
+misleading-2,real + cGAN (plain),2,13762,0.7893474785641622,fingerprint:cos 1894; comove:min_corr 1584; range:S4 333; range:S2 112; range:S8 50,0.9661350659544041
+misleading-3,real + cGAN (plain),0,13904,0.7567606444188723,fingerprint:cos 1803; comove:min_corr 1609; range:S7 631; range:S8 583; range:S5 497,0.983205756743289
+misleading-3,real + cGAN (plain),1,13904,0.7325949367088608,comove:min_corr 1374; fingerprint:cos 1321; range:S4 1316; range:S7 1069; range:S5 843,0.9910062667131989
+misleading-3,real + cGAN (plain),2,13904,0.5511363636363636,comove:min_corr 2258; range:S4 2008; fingerprint:cos 1845; range:S7 1464; range:S5 1144,0.9922779975875423
+misleading-4,real + cGAN (plain),0,13908,0.6144664941041127,range:S4 3429; range:S7 3014; range:S8 2905; range:S5 2771; range:S6 2627,0.9732492247926279
+misleading-4,real + cGAN (plain),1,13908,0.6824129997123958,comove:min_corr 3261; fingerprint:cos 1623; range:S4 880; range:S2 12,0.9538379074114017
+misleading-4,real + cGAN (plain),2,13908,0.6090020132297957,comove:min_corr 2753; fingerprint:cos 2208; range:S4 1734; range:S6 393; range:S8 173,0.9469356329750914
+lolo-L1,real + cGAN (plain),0,14500,0.5856551724137931,range:S8 3042; range:S7 2304; range:S6 2171; fingerprint:cos 1826; jump:S6 1675,0.9898413489619557
+lolo-L2,real + cGAN (plain),0,14958,0.646744217141329,comove:min_corr 2200; fingerprint:cos 1875; range:S4 1843; range:S7 1678; range:S8 1587,0.9605834888160791
+lolo-L3,real + cGAN (plain),0,14506,0.5817592720253688,range:S4 3743; comove:min_corr 3067; range:S7 2687; range:S8 2552; range:S6 2510,0.9944354929414858
+lolo-L4,real + cGAN (plain),0,14494,0.6582033945080723,comove:min_corr 2504; range:S8 1718; range:S7 1669; range:S4 1602; fingerprint:cos 1594,0.9810232721767272
+lolo-L5,real + cGAN (plain),0,14510,0.6820124052377671,comove:min_corr 2248; range:S7 1173; fingerprint:cos 1112; range:S1 1089; range:S8 1069,0.9782485997702496
+lolo-L6,real + cGAN (plain),0,14502,0.7625155151013653,fingerprint:cos 1899; comove:min_corr 1147; range:S7 471; range:S8 266; range:S3 223,0.9781089767028488

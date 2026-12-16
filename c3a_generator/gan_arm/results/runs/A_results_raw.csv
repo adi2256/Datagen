@@ -1,0 +1,27 @@
+split,arm,seed,macro_f1,acc,n_synth_kept
+timeblock,real only,0,0.9728627304651475,0.9447879858657244,0
+timeblock,real + C3A counterfactual (drift only),0,0.9377743038514129,0.8891342756183745,10666
+timeblock,real + cGAN (routed + date adversary),0,0.9651234945352593,0.943904593639576,9828
+timeblock,real only,1,0.9590318611156735,0.9143109540636042,0
+timeblock,real + C3A counterfactual (drift only),1,0.9507445783349544,0.916077738515901,10657
+timeblock,real + cGAN (routed + date adversary),1,0.9666824917206943,0.926678445229682,10199
+timeblock,real only,2,0.9605807235622467,0.9191696113074205,0
+timeblock,real + C3A counterfactual (drift only),2,0.9383549158302292,0.8878091872791519,10694
+timeblock,real + cGAN (routed + date adversary),2,0.9703469864284767,0.9403710247349824,9854
+misleading-1,real only,0,0.7299369105729564,0.5863991081382386,0
+misleading-1,real + C3A counterfactual (drift only),0,0.8458226296679375,0.7034559643255296,11347
+misleading-1,real + cGAN (routed + date adversary),0,0.8532861060136843,0.717391304347826,11849
+misleading-1,real only,1,0.7319706196443465,0.5863991081382386,0
+misleading-1,real + C3A counterfactual (drift only),1,0.8565519828303726,0.7190635451505016,11358
+misleading-1,real + cGAN (routed + date adversary),1,0.8852399744016402,0.778149386845039,9251
+misleading-1,real only,2,0.7275066741750084,0.5875139353400223,0
+misleading-1,real + C3A counterfactual (drift only),2,0.8438472059958034,0.7006688963210702,11378
+misleading-1,real + cGAN (routed + date adversary),2,0.901470867734892,0.8021181716833891,10195
+misleading-2,real only,0,0.944859514745052,0.890139335476956,0
+misleading-2,real + C3A counterfactual (drift only),0,0.9320412398772041,0.8794212218649518,10970
+misleading-2,real + cGAN (routed + date adversary),0,0.9347589976107015,0.8729903536977492,10923
+misleading-2,real only,1,0.9295527365142631,0.8590568060021436,0
+misleading-2,real + C3A counterfactual (drift only),1,0.931894115196552,0.8740621650589496,10966
+misleading-2,real + cGAN (routed + date adversary),1,0.9219142251044369,0.845123258306538,10081
+misleading-2,real only,2,0.9150535610614984,0.8258306538049304,0
+misleading-2,real + C3A counterfactual (drift only),2,0.9355042649502229,0.8853161843515541,10957

@@ -1,0 +1,27 @@
+split,arm,seed,generated,pass_rate,top_failures,baseline_gas_leak_f1
+timeblock,real only,0,0,,,0.9718170526431266
+timeblock,real + C3A counterfactual (drift only),0,12966,0.8226129878142835,comove:min_corr 1012; fingerprint:cos 413; range:S4 357; jump:S2 354; jump:S5 182,0.2641627237021478
+timeblock,real + cGAN (routed + date adversary),0,12966,0.7579824155483572,comove:min_corr 2316; fingerprint:cos 1088; range:S4 343; range:S7 27,0.2872569683616456
+timeblock,real only,1,0,,,0.9728160374181833
+timeblock,real + C3A counterfactual (drift only),1,12966,0.821918864723122,comove:min_corr 1010; fingerprint:cos 423; jump:S2 372; range:S4 360; jump:S6 198,0.2536262343796407
+timeblock,real + cGAN (routed + date adversary),1,12966,0.7865957118617923,comove:min_corr 2588; fingerprint:cos 628; range:S4 45; range:S7 12,0.2856483559547801
+timeblock,real only,2,0,,,0.9724287548954026
+timeblock,real + C3A counterfactual (drift only),2,12966,0.8247724818756749,comove:min_corr 1035; fingerprint:cos 428; jump:S2 377; range:S4 305; jump:S4 183,0.258417070838013
+timeblock,real + cGAN (routed + date adversary),2,12966,0.7599876600339349,comove:min_corr 2024; fingerprint:cos 1589; range:S4 71,0.3133222086830333
+misleading-1,real only,0,0,,,0.9830135006501793
+misleading-1,real + C3A counterfactual (drift only),0,13906,0.815978714224076,comove:min_corr 919; range:S4 664; fingerprint:cos 469; jump:S2 311; jump:S4 171,0.2564735276435536
+misleading-1,real + cGAN (routed + date adversary),0,13906,0.8520782396088019,comove:min_corr 1484; jump:S5 448; jump:S7 447; jump:S6 424; jump:S8 413,0.2660915067695167
+misleading-1,real only,1,0,,,0.9834954967896401
+misleading-1,real + C3A counterfactual (drift only),1,13906,0.8167697396807133,comove:min_corr 941; range:S4 657; fingerprint:cos 438; jump:S2 299; jump:S4 193,0.2656955117698607
+misleading-1,real + cGAN (routed + date adversary),1,13906,0.6652524090320725,comove:min_corr 3548; fingerprint:cos 1586; range:S8 726; range:S6 691; range:S4 558,0.2904183185527143
+misleading-1,real only,2,0,,,0.9855949405792387
+misleading-1,real + C3A counterfactual (drift only),2,13906,0.8182079677836905,comove:min_corr 927; range:S4 662; fingerprint:cos 444; jump:S2 272; jump:S3 196,0.256725008222331
+misleading-1,real + cGAN (routed + date adversary),2,13906,0.7331367754925932,comove:min_corr 2094; fingerprint:cos 1572; range:S4 694; jump:S6 486; range:S5 480,0.30942167589752695
+misleading-2,real only,0,0,,,0.9806046229800573
+misleading-2,real + C3A counterfactual (drift only),0,13762,0.7971225112628978,comove:min_corr 1181; fingerprint:cos 559; range:S4 470; jump:S2 466; jump:S5 220,0.2563491155359348
+misleading-2,real + cGAN (routed + date adversary),0,13762,0.793707309984014,comove:min_corr 2267; fingerprint:cos 1515; range:S4 247,0.2605326885348065
+misleading-2,real only,1,0,,,0.9776401048629619
+misleading-2,real + C3A counterfactual (drift only),1,13762,0.7968318558349077,comove:min_corr 1162; fingerprint:cos 576; range:S4 476; jump:S2 446; jump:S5 236,0.2569123386892885
+misleading-2,real + cGAN (routed + date adversary),1,13762,0.7325243423920942,comove:min_corr 2028; fingerprint:cos 1479; range:S4 1304; jump:S8 1215; jump:S6 1197,0.28446892222736464
+misleading-2,real only,2,0,,,0.9777517618537092
+misleading-2,real + C3A counterfactual (drift only),2,13762,0.79617788112193,comove:min_corr 1215; fingerprint:cos 608; range:S4 457; jump:S2 443; jump:S5 266,0.25877366546942104

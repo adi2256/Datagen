@@ -1,0 +1,61 @@
+{'split': 'random 5-fold', 'arm': 'real only [baseline features]', 'macro_f1': 0.9740804308102353, 'acc': 0.9741625700240082} 7
+{'split': 'random 5-fold', 'arm': 'real only [full features]', 'macro_f1': 0.9989890927088189, 'acc': 0.9989710757974163} 16
+{'split': 'leave-L1-out', 'arm': 'real only [baseline features]', 'macro_f1': 0.4489856046813818, 'acc': 0.4529058116232465} 20
+{'split': 'leave-L1-out', 'arm': 'real only [response features]', 'macro_f1': 0.7657904067112495, 'acc': 0.7775551102204409} 21
+{'split': 'leave-L1-out', 'arm': 'real only', 'macro_f1': 0.7560679998574403, 'acc': 0.7535070140280561} 23
+{'split': 'leave-L1-out', 'arm': 'real + conventional aug', 'macro_f1': 0.7699868062733346, 'acc': 0.7661990647962592} 34
+{'split': 'leave-L1-out', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.7869602858541166, 'acc': 0.7855711422845691} 70
+{'split': 'leave-L1-out', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 0.7928142502795147, 'acc': 0.7922511690046761} 99
+{'split': 'leave-L1-out', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 0.7566932494335838, 'acc': 0.7528390113560455} 127
+{'split': 'leave-L2-out', 'arm': 'real only [baseline features]', 'macro_f1': 0.955691703031442, 'acc': 0.9787066246056783} 130
+{'split': 'leave-L2-out', 'arm': 'real only [response features]', 'macro_f1': 0.9623166765990119, 'acc': 0.9802839116719243} 132
+{'split': 'leave-L2-out', 'arm': 'real only', 'macro_f1': 0.9834842979446499, 'acc': 0.9929022082018928} 134
+{'split': 'leave-L2-out', 'arm': 'real + conventional aug', 'macro_f1': 0.9768949829653449, 'acc': 0.9897476340694006} 147
+{'split': 'leave-L2-out', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.9910368087303152, 'acc': 0.9960567823343849} 184
+{'split': 'leave-L2-out', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 0.9928684503994798, 'acc': 0.9968454258675079} 215
+{'split': 'leave-L2-out', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 0.9762433028105416, 'acc': 0.9889589905362776} 242
+{'split': 'leave-L3-out', 'arm': 'real only [baseline features]', 'macro_f1': 0.9433509000550797, 'acc': 0.9424364123159303} 245
+{'split': 'leave-L3-out', 'arm': 'real only [response features]', 'macro_f1': 0.9993311018084301, 'acc': 0.999330655957162} 247
+{'split': 'leave-L3-out', 'arm': 'real only', 'macro_f1': 1.0, 'acc': 1.0} 249
+{'split': 'leave-L3-out', 'arm': 'real + conventional aug', 'macro_f1': 1.0, 'acc': 1.0} 261
+{'split': 'leave-L3-out', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.9993311018084301, 'acc': 0.999330655957162} 295
+{'split': 'leave-L3-out', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 1.0, 'acc': 1.0} 324
+{'split': 'leave-L3-out', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 1.0, 'acc': 1.0} 353
+{'split': 'leave-L4-out', 'arm': 'real only [baseline features]', 'macro_f1': 0.8761457355935974, 'acc': 0.8806666666666667} 355
+{'split': 'leave-L4-out', 'arm': 'real only [response features]', 'macro_f1': 0.9786671734216925, 'acc': 0.9786666666666667} 357
+{'split': 'leave-L4-out', 'arm': 'real only', 'macro_f1': 0.995332969690858, 'acc': 0.9953333333333333} 359
+{'split': 'leave-L4-out', 'arm': 'real + conventional aug', 'macro_f1': 0.9973332925177237, 'acc': 0.9973333333333333} 370
+{'split': 'leave-L4-out', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.9879925800739787, 'acc': 0.988} 407
+{'split': 'leave-L4-out', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 0.9879914214169447, 'acc': 0.988} 437
+{'split': 'leave-L4-out', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 0.997335533357778, 'acc': 0.9973333333333333} 464
+{'split': 'leave-L5-out', 'arm': 'real only [baseline features]', 'macro_f1': 0.6767739924795317, 'acc': 0.6890080428954424} 467
+{'split': 'leave-L5-out', 'arm': 'real only [response features]', 'macro_f1': 0.991956613301659, 'acc': 0.9919571045576407} 469
+{'split': 'leave-L5-out', 'arm': 'real only', 'macro_f1': 0.9892984618596602, 'acc': 0.9892761394101877} 470
+{'split': 'leave-L5-out', 'arm': 'real + conventional aug', 'macro_f1': 0.9919673814901012, 'acc': 0.9919571045576407} 482
+{'split': 'leave-L5-out', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.9932980913606947, 'acc': 0.9932975871313673} 518
+{'split': 'leave-L5-out', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 0.9919432554935605, 'acc': 0.9919571045576407} 549
+{'split': 'leave-L5-out', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 0.9826464465462343, 'acc': 0.982573726541555} 575
+{'split': 'leave-L6-out', 'arm': 'real only [baseline features]', 'macro_f1': 0.701661442381187, 'acc': 0.7446524064171123} 578
+{'split': 'leave-L6-out', 'arm': 'real only [response features]', 'macro_f1': 0.9402404887649244, 'acc': 0.9398395721925134} 580
+{'split': 'leave-L6-out', 'arm': 'real only', 'macro_f1': 0.9068891580922551, 'acc': 0.9097593582887701} 581
+{'split': 'leave-L6-out', 'arm': 'real + conventional aug', 'macro_f1': 0.8643763346223213, 'acc': 0.875} 592
+{'split': 'leave-L6-out', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.9435584522747131, 'acc': 0.9431818181818182} 624
+{'split': 'leave-L6-out', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 0.9388196211225452, 'acc': 0.9385026737967914} 653
+{'split': 'leave-L6-out', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 0.7260346922440231, 'acc': 0.7921122994652406} 678
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real only [baseline features]', 'macro_f1': 0.707071377502539, 'acc': 0.6780035335689046} 681
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real only [response features]', 'macro_f1': 0.9572822789383298, 'acc': 0.9169611307420494} 682
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real only', 'macro_f1': 0.9728627304651475, 'acc': 0.9447879858657244} 684
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real + conventional aug', 'macro_f1': 0.9548531698431738, 'acc': 0.9068021201413428} 694
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real + C3A counterfactual (drift+ventilation)', 'macro_f1': 0.9232609797299864, 'acc': 0.8560070671378092} 720
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real + C3A counterfactual (drift only)', 'macro_f1': 0.9377743038514129, 'acc': 0.8891342756183745} 744
+{'split': 'time-block (30 May-13 Jun 2011)', 'arm': 'real + C3A counterfactual (ventilation only)', 'macro_f1': 0.8853767163793211, 'acc': 0.7747349823321554} 763
+                                              macro_f1           acc       
+                                                  mean    std   mean    std
+arm                                                                        
+real + C3A counterfactual (drift only)           0.951  0.080  0.951  0.081
+real + C3A counterfactual (drift+ventilation)    0.950  0.083  0.951  0.084
+real + C3A counterfactual (ventilation only)     0.906  0.129  0.919  0.114
+real + conventional aug                          0.933  0.095  0.937  0.096
+real only                                        0.939  0.096  0.940  0.098
+real only [baseline features]                    0.767  0.196  0.781  0.196
+real only [response features]                    0.940  0.088  0.945  0.084

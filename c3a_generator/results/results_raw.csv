@@ -1,0 +1,52 @@
+split,arm,macro_f1,acc
+random 5-fold,real only [baseline features],0.9740804308102353,0.9741625700240082
+random 5-fold,real only [full features],0.9989890927088189,0.9989710757974163
+leave-L1-out,real only [baseline features],0.4489856046813818,0.4529058116232465
+leave-L1-out,real only [response features],0.7657904067112495,0.7775551102204409
+leave-L1-out,real only,0.7560679998574403,0.7535070140280561
+leave-L1-out,real + conventional aug,0.7699868062733346,0.7661990647962592
+leave-L1-out,real + C3A counterfactual (drift+ventilation),0.7869602858541166,0.7855711422845691
+leave-L1-out,real + C3A counterfactual (drift only),0.7928142502795147,0.7922511690046761
+leave-L1-out,real + C3A counterfactual (ventilation only),0.7566932494335838,0.7528390113560455
+leave-L2-out,real only [baseline features],0.955691703031442,0.9787066246056783
+leave-L2-out,real only [response features],0.9623166765990119,0.9802839116719243
+leave-L2-out,real only,0.9834842979446499,0.9929022082018928
+leave-L2-out,real + conventional aug,0.9768949829653449,0.9897476340694006
+leave-L2-out,real + C3A counterfactual (drift+ventilation),0.9910368087303152,0.9960567823343849
+leave-L2-out,real + C3A counterfactual (drift only),0.9928684503994798,0.9968454258675079
+leave-L2-out,real + C3A counterfactual (ventilation only),0.9762433028105416,0.9889589905362776
+leave-L3-out,real only [baseline features],0.9433509000550797,0.9424364123159303
+leave-L3-out,real only [response features],0.9993311018084301,0.999330655957162
+leave-L3-out,real only,1.0,1.0
+leave-L3-out,real + conventional aug,1.0,1.0
+leave-L3-out,real + C3A counterfactual (drift+ventilation),0.9993311018084301,0.999330655957162
+leave-L3-out,real + C3A counterfactual (drift only),1.0,1.0
+leave-L3-out,real + C3A counterfactual (ventilation only),1.0,1.0
+leave-L4-out,real only [baseline features],0.8761457355935974,0.8806666666666667
+leave-L4-out,real only [response features],0.9786671734216925,0.9786666666666667
+leave-L4-out,real only,0.995332969690858,0.9953333333333333
+leave-L4-out,real + conventional aug,0.9973332925177237,0.9973333333333333
+leave-L4-out,real + C3A counterfactual (drift+ventilation),0.9879925800739787,0.988
+leave-L4-out,real + C3A counterfactual (drift only),0.9879914214169447,0.988
+leave-L4-out,real + C3A counterfactual (ventilation only),0.997335533357778,0.9973333333333333
+leave-L5-out,real only [baseline features],0.6767739924795317,0.6890080428954424
+leave-L5-out,real only [response features],0.991956613301659,0.9919571045576407
+leave-L5-out,real only,0.9892984618596602,0.9892761394101877
+leave-L5-out,real + conventional aug,0.9919673814901012,0.9919571045576407
+leave-L5-out,real + C3A counterfactual (drift+ventilation),0.9932980913606947,0.9932975871313673
+leave-L5-out,real + C3A counterfactual (drift only),0.9919432554935605,0.9919571045576407
+leave-L5-out,real + C3A counterfactual (ventilation only),0.9826464465462343,0.982573726541555
+leave-L6-out,real only [baseline features],0.701661442381187,0.7446524064171123
+leave-L6-out,real only [response features],0.9402404887649244,0.9398395721925134
+leave-L6-out,real only,0.9068891580922551,0.9097593582887701
+leave-L6-out,real + conventional aug,0.8643763346223213,0.875
+leave-L6-out,real + C3A counterfactual (drift+ventilation),0.9435584522747131,0.9431818181818182
+leave-L6-out,real + C3A counterfactual (drift only),0.9388196211225452,0.9385026737967914
+leave-L6-out,real + C3A counterfactual (ventilation only),0.7260346922440231,0.7921122994652406
+time-block (30 May-13 Jun 2011),real only [baseline features],0.707071377502539,0.6780035335689046
+time-block (30 May-13 Jun 2011),real only [response features],0.9572822789383298,0.9169611307420494
+time-block (30 May-13 Jun 2011),real only,0.9728627304651475,0.9447879858657244
+time-block (30 May-13 Jun 2011),real + conventional aug,0.9548531698431738,0.9068021201413428
+time-block (30 May-13 Jun 2011),real + C3A counterfactual (drift+ventilation),0.9232609797299864,0.8560070671378092
+time-block (30 May-13 Jun 2011),real + C3A counterfactual (drift only),0.9377743038514129,0.8891342756183745
+time-block (30 May-13 Jun 2011),real + C3A counterfactual (ventilation only),0.8853767163793211,0.7747349823321554

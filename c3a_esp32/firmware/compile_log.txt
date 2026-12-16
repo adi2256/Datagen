@@ -1,0 +1,12 @@
+arduino-cli 1.1.1, esp32:esp32@3.0.7, board esp32:esp32:esp32, placeholder 8-byte model + identity c3a_norm.h (not shipped)
+Note: ctags preprocessing replaced by a no-op (arduino ctags download blocked); sketch has explicit prototypes.
+SIMULATE=1:
+Sketch uses 338361 bytes (25%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 34720 bytes (10%) of dynamic memory, leaving 292960 bytes for local variables. Maximum is 327680 bytes.
+SIMULATE=0:
+Sketch uses 344341 bytes (26%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 34832 bytes (10%) of dynamic memory, leaving 292848 bytes for local variables. Maximum is 327680 bytes.
+empty sketch baseline: 278289 B flash, 20232 B RAM
+Rebuilt 2026-12-13 with the trained model (export_model.py --arm conv_clean --clip 4, 5,824 B flatbuffer):
+SIMULATE=1: Sketch uses 344169 bytes (26%); Global variables use 34720 bytes (10%)
+SIMULATE=0: Sketch uses 350149 bytes (26%); Global variables use 34832 bytes (10%)

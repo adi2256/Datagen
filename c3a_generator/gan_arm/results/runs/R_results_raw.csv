@@ -1,0 +1,29 @@
+split,arm,seed,macro_f1,acc,n_synth_kept
+timeblock,real + cGAN (plain) [response features],0,0.9445340692715362,0.8953180212014135,7723
+timeblock,real + cGAN (routed + date adversary) [response features],0,0.9614616404529918,0.943904593639576,9828
+timeblock,real + cGAN (plain) [response features],1,0.9738921107342159,0.9580388692579506,9372
+timeblock,real + cGAN (routed + date adversary) [response features],1,0.9365333229310916,0.8648409893992933,10199
+timeblock,real + cGAN (plain) [response features],2,0.8582066017364337,0.7371908127208481,6779
+timeblock,real + cGAN (routed + date adversary) [response features],2,0.9691514607344315,0.9341872791519434,9854
+misleading-1,real + cGAN (plain) [response features],0,0.902418981034493,0.7954292084726867,11056
+misleading-1,real + cGAN (routed + date adversary) [response features],0,0.872554247488241,0.7480490523968785,11849
+misleading-1,real + cGAN (plain) [response features],1,0.8976275891748355,0.7915273132664437,11960
+misleading-1,real + cGAN (routed + date adversary) [response features],1,0.9021579545706905,0.7993311036789298,9251
+misleading-1,real + cGAN (plain) [response features],2,0.8975117165320201,0.7892976588628763,9915
+misleading-1,real + cGAN (routed + date adversary) [response features],2,0.9132270428319186,0.8210702341137124,10195
+misleading-2,real + cGAN (plain) [response features],0,0.956808822990643,0.9072883172561629,10273
+misleading-2,real + cGAN (routed + date adversary) [response features],0,0.9282160532913726,0.8638799571275455,10923
+misleading-2,real + cGAN (plain) [response features],1,0.9521153593483117,0.8997856377277599,8096
+misleading-2,real + cGAN (routed + date adversary) [response features],1,0.9124162001634325,0.8327974276527331,10081
+misleading-2,real + cGAN (plain) [response features],2,0.9330478034016735,0.8681672025723473,10863
+misleading-2,real + cGAN (routed + date adversary) [response features],2,0.9396832325028424,0.8804930332261522,9816
+lolo-L1,real + cGAN (plain) [response features],0,0.761229754781161,0.7682030728122913,8492
+lolo-L1,real + cGAN (routed + date adversary) [response features],0,0.7745088413652768,0.7762191048764195,12062
+lolo-L2,real + cGAN (plain) [response features],0,0.9436160659755284,0.9621451104100947,9674
+lolo-L2,real + cGAN (routed + date adversary) [response features],0,0.9164707476028691,0.944006309148265,13086
+lolo-L3,real + cGAN (plain) [response features],0,0.9986622073578595,0.998661311914324,8439
+lolo-L3,real + cGAN (routed + date adversary) [response features],0,0.993979108109242,0.9939759036144579,10143
+lolo-L4,real + cGAN (plain) [response features],0,0.9772998709476373,0.9773333333333334,9540
+lolo-L4,real + cGAN (routed + date adversary) [response features],0,0.9678848795897507,0.968,11010
+lolo-L5,real + cGAN (plain) [response features],0,0.981976121288026,0.9819034852546917,9896
+lolo-L5,real + cGAN (routed + date adversary) [response features],0,0.9879214134064812,0.9879356568364611,11587

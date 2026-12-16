@@ -1,0 +1,100 @@
+split,arm,mean,std,count
+lolo-L1,real + C3A (drift),79.6,0.4,5
+lolo-L1,real + C3A (drift) [response features],79.6,0.6,5
+lolo-L1,real + C3A (drift+ventilation),79.6,0.4,5
+lolo-L1,real + C3A (ventilation),75.5,1.6,5
+lolo-L1,real + conventional aug,79.1,1.0,5
+lolo-L1,real + conventional aug [response features],79.0,1.2,5
+lolo-L1,real only,78.1,1.8,5
+lolo-L1,real only [baseline features],44.5,1.0,5
+lolo-L1,real only [response features],76.2,1.1,5
+lolo-L2,real + C3A (drift),99.1,0.3,5
+lolo-L2,real + C3A (drift) [response features],98.8,0.3,5
+lolo-L2,real + C3A (drift+ventilation),98.2,0.7,5
+lolo-L2,real + C3A (ventilation),97.5,0.7,5
+lolo-L2,real + conventional aug,98.0,0.3,5
+lolo-L2,real + conventional aug [response features],96.2,0.1,5
+lolo-L2,real only,98.1,0.2,5
+lolo-L2,real only [baseline features],95.4,0.4,5
+lolo-L2,real only [response features],96.2,0.1,5
+lolo-L3,real + C3A (drift),99.9,0.0,5
+lolo-L3,real + C3A (drift) [response features],99.9,0.0,5
+lolo-L3,real + C3A (drift+ventilation),99.9,0.0,5
+lolo-L3,real + C3A (ventilation),99.9,0.0,5
+lolo-L3,real + conventional aug,100.0,0.0,5
+lolo-L3,real + conventional aug [response features],100.0,0.0,5
+lolo-L3,real only,100.0,0.0,5
+lolo-L3,real only [baseline features],94.6,0.4,5
+lolo-L3,real only [response features],99.9,0.0,5
+lolo-L4,real + C3A (drift),98.9,0.1,5
+lolo-L4,real + C3A (drift) [response features],98.7,0.2,5
+lolo-L4,real + C3A (drift+ventilation),98.9,0.1,5
+lolo-L4,real + C3A (ventilation),99.8,0.0,5
+lolo-L4,real + conventional aug,99.7,0.1,5
+lolo-L4,real + conventional aug [response features],98.5,0.3,5
+lolo-L4,real only,99.6,0.0,5
+lolo-L4,real only [baseline features],87.3,0.2,5
+lolo-L4,real only [response features],98.0,0.1,5
+lolo-L5,real + C3A (drift),99.2,0.1,5
+lolo-L5,real + C3A (drift) [response features],99.1,0.1,5
+lolo-L5,real + C3A (drift+ventilation),99.1,0.1,5
+lolo-L5,real + C3A (ventilation),98.3,0.1,5
+lolo-L5,real + conventional aug,99.2,0.1,5
+lolo-L5,real + conventional aug [response features],99.1,0.1,5
+lolo-L5,real only,98.8,0.2,5
+lolo-L5,real only [baseline features],69.9,1.9,5
+lolo-L5,real only [response features],99.2,0.0,5
+lolo-L6,real + C3A (drift),94.0,0.2,5
+lolo-L6,real + C3A (drift) [response features],93.4,0.3,5
+lolo-L6,real + C3A (drift+ventilation),93.6,0.2,5
+lolo-L6,real + C3A (ventilation),72.7,0.1,5
+lolo-L6,real + conventional aug,86.6,1.2,5
+lolo-L6,real + conventional aug [response features],94.7,0.1,5
+lolo-L6,real only,92.2,1.0,5
+lolo-L6,real only [baseline features],70.7,0.4,5
+lolo-L6,real only [response features],94.2,0.2,5
+misleading-1,real + C3A (drift),84.7,0.9,5
+misleading-1,real + C3A (drift) [response features],84.7,0.9,5
+misleading-1,real + C3A (drift+ventilation),80.4,1.5,5
+misleading-1,real + C3A (ventilation),72.9,0.1,5
+misleading-1,real + conventional aug,73.0,0.3,5
+misleading-1,real + conventional aug [response features],90.8,0.3,5
+misleading-1,real only,73.1,0.2,5
+misleading-1,real only [baseline features],67.0,0.2,5
+misleading-1,real only [response features],88.8,0.1,5
+misleading-2,real + C3A (drift),92.9,0.4,5
+misleading-2,real + C3A (drift) [response features],92.5,0.4,5
+misleading-2,real + C3A (drift+ventilation),92.0,0.3,5
+misleading-2,real + C3A (ventilation),87.9,0.1,5
+misleading-2,real + conventional aug,90.4,0.2,5
+misleading-2,real + conventional aug [response features],95.4,0.0,5
+misleading-2,real only,92.9,1.1,5
+misleading-2,real only [baseline features],71.5,0.5,5
+misleading-2,real only [response features],94.9,0.1,5
+misleading-3,real + C3A (drift),82.7,0.6,5
+misleading-3,real + C3A (drift) [response features],82.4,0.4,5
+misleading-3,real + C3A (drift+ventilation),82.8,0.6,5
+misleading-3,real + C3A (ventilation),75.5,0.3,5
+misleading-3,real + conventional aug,80.0,0.4,5
+misleading-3,real + conventional aug [response features],85.5,0.3,5
+misleading-3,real only,80.7,0.3,5
+misleading-3,real only [baseline features],60.5,0.6,5
+misleading-3,real only [response features],84.1,0.5,5
+misleading-4,real + C3A (drift),98.8,0.1,5
+misleading-4,real + C3A (drift) [response features],98.7,0.1,5
+misleading-4,real + C3A (drift+ventilation),98.3,0.2,5
+misleading-4,real + C3A (ventilation),95.3,0.2,5
+misleading-4,real + conventional aug,99.5,0.1,5
+misleading-4,real + conventional aug [response features],98.9,0.2,5
+misleading-4,real only,99.5,0.1,5
+misleading-4,real only [baseline features],67.6,0.6,5
+misleading-4,real only [response features],98.9,0.1,5
+timeblock,real + C3A (drift),94.8,0.4,5
+timeblock,real + C3A (drift) [response features],93.7,0.5,5
+timeblock,real + C3A (drift+ventilation),92.2,0.6,5
+timeblock,real + C3A (ventilation),88.5,1.0,5
+timeblock,real + conventional aug,96.0,0.6,5
+timeblock,real + conventional aug [response features],95.2,0.3,5
+timeblock,real only,96.3,0.6,5
+timeblock,real only [baseline features],71.5,0.8,5
+timeblock,real only [response features],95.5,0.2,5

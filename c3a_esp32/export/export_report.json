@@ -1,0 +1,36 @@
+{
+ "arm": "conv_clean",
+ "seed": 0,
+ "check_split": "misleading-1",
+ "float": {
+  "macro_f1": 0.9379494465855734,
+  "gas_f1": 0.939751583846994,
+  "far_window": 0.04180602006688963,
+  "miss_window": 0.007571534745447789,
+  "run_false_alarm": 0.015050167224080268,
+  "run_wrong_first_alarm": 0.2246376811594203,
+  "run_missed": 0.01282051282051282,
+  "latency_median_s": 13.0,
+  "latency_p90_s": 35.0
+ },
+ "int8_clip4": {
+  "macro_f1": 0.9357033875321216,
+  "gas_f1": 0.9387062417674552,
+  "far_window": 0.036231884057971016,
+  "miss_window": 0.00929022668153103,
+  "run_false_alarm": 0.015050167224080268,
+  "run_wrong_first_alarm": 0.22686733556298774,
+  "run_missed": 0.01282051282051282,
+  "latency_median_s": 13.0,
+  "latency_p90_s": 36.0
+ },
+ "clip": 4.0,
+ "tflite_bytes": 5824,
+ "params": 1686,
+ "macs": 1632,
+ "ops": [
+  "DELEGATE",
+  "FULLY_CONNECTED",
+  "SOFTMAX"
+ ]
+}

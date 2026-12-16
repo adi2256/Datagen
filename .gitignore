@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+c3a_generator/data/*.npz
+c3a_generator/gan_arm/models/
+gan_cache/
+*.zip

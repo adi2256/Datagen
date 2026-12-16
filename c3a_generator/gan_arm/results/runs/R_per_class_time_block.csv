@@ -1,0 +1,7 @@
+arm,seed,Ammonia_10000,CO_4000,Toluene_200
+real + cGAN (plain) [response features],0,1.0,0.9408983451536643,0.8927038626609443
+real + cGAN (routed + date adversary) [response features],0,1.0,0.9062754686226568,0.9781094527363184
+real + cGAN (plain) [response features],1,1.0,0.9621621621621622,0.9595141700404858
+real + cGAN (routed + date adversary) [response features],1,1.0,0.9661016949152542,0.8434982738780207
+real + cGAN (plain) [response features],2,1.0,0.9848942598187311,0.58972554539057
+real + cGAN (routed + date adversary) [response features],2,1.0,0.9597523219814241,0.9477020602218701

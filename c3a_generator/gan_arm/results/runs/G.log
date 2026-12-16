@@ -1,0 +1,23 @@
+[     13s] lolo-L3: train 7253 test 1494, C3A model fitted
+[    192s]     gan[disent s0] {'it': 250, 'lD': 0.5968254804611206, 'lG': 1.7641884088516235, 'kl_uniform': 0.0028918981552124023, 'adv_ce': 1.607770562171936, 'sec': 171}
+[    364s]     gan[disent s0] {'it': 500, 'lD': 0.343467652797699, 'lG': 2.670907497406006, 'kl_uniform': 0.04122304916381836, 'adv_ce': 1.5219212770462036, 'sec': 343}
+[    530s]     gan[disent s0] {'it': 750, 'lD': 0.37973418831825256, 'lG': 2.8483023643493652, 'kl_uniform': 0.06058323383331299, 'adv_ce': 1.5328375101089478, 'sec': 508}
+[    703s]     gan[disent s0] {'it': 1000, 'lD': 0.5295204520225525, 'lG': 2.0324387550354004, 'kl_uniform': 0.09365463256835938, 'adv_ce': 1.4577255249023438, 'sec': 681}
+[    871s]     gan[disent s0] {'it': 1250, 'lD': 0.37704458832740784, 'lG': 0.8104647397994995, 'kl_uniform': 0.11851119995117188, 'adv_ce': 1.549890160560608, 'sec': 850}
+[   1039s]     gan[disent s0] {'it': 1500, 'lD': 0.19801026582717896, 'lG': 1.3164830207824707, 'kl_uniform': 0.11623120307922363, 'adv_ce': 1.4476169347763062, 'sec': 1018}
+[   1203s]     gan[disent s0] {'it': 1750, 'lD': 0.18870161473751068, 'lG': 1.6798553466796875, 'kl_uniform': 0.1292438507080078, 'adv_ce': 1.4842681884765625, 'sec': 1181}
+[   1365s]     gan[disent s0] {'it': 2000, 'lD': 0.1638128012418747, 'lG': 1.6862609386444092, 'kl_uniform': 0.10841310024261475, 'adv_ce': 1.5315959453582764, 'sec': 1344}
+[   1446s]   lolo-L3 s0 gan_disent: F1 100.0 kept 10143 (1433s)
+[   1446s] lolo-L3 done in 1446s
+Macro-F1 (%) mean ± std over seeds. LOLO mean = mean over the six leave-location-out splits, per seed.
+
+| arm | lolo-L3 | LOLO mean | seeds |
+|---|---|---|---|
+| real + cGAN (routed + date adversary) | 100.0 ± 0.0 | 100.0 ± 0.0 | 1 |
+
+Synthetic runs: plausibility pass rate (%) and baseline-only gas F1 (%) of kept runs (lower = date shortcut broken; real training runs listed as 'real only'), mean over splits/seeds:
+
+| arm                                   |   pass_rate |   baseline_gas_leak_f1 |
+|:--------------------------------------|------------:|-----------------------:|
+| real + cGAN (routed + date adversary) |        69.9 |                   29.2 |
+

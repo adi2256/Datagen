@@ -1,0 +1,12 @@
+split,n_train,n_test,test_sessions,test_gases
+lolo-L1,7250,1497,Ammonia/L1;Benzene/L1;CO/L1;Methane/L1;Toluene/L1,Ammonia_10000;Benzene_200;CO_4000;Methane_1000;Toluene_200
+lolo-L2,7479,1268,Ammonia/L2;Benzene/L2;CO/L2;Methane/L2;Toluene/L2,Ammonia_10000;Benzene_200;CO_4000;Methane_1000;Toluene_200
+lolo-L3,7253,1494,Ammonia/L3;Benzene/L3;CO/L3;Methane/L3;Toluene/L3,Ammonia_10000;Benzene_200;CO_4000;Methane_1000;Toluene_200
+lolo-L4,7247,1500,Ammonia/L4;Benzene/L4;CO/L4;Methane/L4;Toluene/L4,Ammonia_10000;Benzene_200;CO_4000;Methane_1000;Toluene_200
+lolo-L5,7255,1492,Ammonia/L5;Benzene/L5;CO/L5;Methane/L5;Toluene/L5,Ammonia_10000;Benzene_200;CO_4000;Methane_1000;Toluene_200
+lolo-L6,7251,1496,Ammonia/L6;Benzene/L6;CO/L6;Methane/L6;Toluene/L6,Ammonia_10000;Benzene_200;CO_4000;Methane_1000;Toluene_200
+timeblock,6483,2264,Ammonia/L3;Ammonia/L4;CO/L2;CO/L3;CO/L4;Toluene/L1;Toluene/L2;Toluene/L3;Toluene/L4,Ammonia_10000;CO_4000;Toluene_200
+misleading-1,6953,1794,Ammonia/L1;CO/L3;CO/L5;Toluene/L1;Toluene/L5;Toluene/L6,Ammonia_10000;CO_4000;Toluene_200
+misleading-2,6881,1866,Ammonia/L5;CO/L2;CO/L3;CO/L6;Toluene/L2;Toluene/L4;Toluene/L6,Ammonia_10000;CO_4000;Toluene_200
+misleading-3,6952,1795,Ammonia/L1;Ammonia/L3;Benzene/L5;Benzene/L6;Toluene/L1;Toluene/L2,Ammonia_10000;Benzene_200;Toluene_200
+misleading-4,6954,1793,Ammonia/L1;Ammonia/L6;CO/L4;Toluene/L2;Toluene/L3;Toluene/L5,Ammonia_10000;CO_4000;Toluene_200

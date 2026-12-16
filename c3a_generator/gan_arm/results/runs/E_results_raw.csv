@@ -1,0 +1,4 @@
+split,arm,seed,macro_f1,acc,n_synth_kept
+lolo-L1,real + cGAN (routed + date adversary),0,0.785686920632735,0.7855711422845691,12062
+lolo-L2,real + cGAN (routed + date adversary),0,0.9336965924402767,0.9597791798107256,13086
+lolo-L3,real + cGAN (routed + date adversary),0,1.0,1.0,10143
