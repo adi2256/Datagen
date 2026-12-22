@@ -1,0 +1,24 @@
+misleading-1
+misleading-2
+misleading-3
+misleading-4
+            err_naive  err_model  real_sd
+session                                  
+Ammonia/L1      0.133      0.222    0.063
+Ammonia/L3      0.063      0.066    0.025
+Ammonia/L5      0.092      0.041    0.046
+Ammonia/L6      0.115      0.063    0.028
+Benzene/L5      0.083      0.038    0.019
+Benzene/L6      0.102      0.032    0.022
+CO/L2           0.065      0.074    0.023
+CO/L3           0.048      0.081    0.014
+CO/L4           0.055      0.046    0.028
+CO/L5           0.053      0.040    0.027
+CO/L6           0.113      0.033    0.019
+Toluene/L1      0.112      0.084    0.093
+Toluene/L2      0.031      0.030    0.020
+Toluene/L3      0.033      0.031    0.021
+Toluene/L4      0.041      0.058    0.027
+Toluene/L5      0.063      0.038    0.016
+Toluene/L6      0.084      0.034    0.024
+ALL {'err_naive': 0.077, 'err_model': 0.07, 'real_sd': 0.033} model better in 65 % of cells

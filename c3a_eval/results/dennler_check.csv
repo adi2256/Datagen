@@ -1,0 +1,15 @@
+location,features,gases,n,balanced_acc,chance
+all,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000;Toluene_200,4553,0.9519972110023187,0.3333333333333333
+all,absolute clean-air level,Ammonia_10000;CO_4000;Toluene_200,4553,0.9644708526299689,0.3333333333333333
+L1,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000;Toluene_200,899,0.9911036789297659,0.3333333333333333
+L1,absolute clean-air level,Ammonia_10000;CO_4000;Toluene_200,899,0.9988851727982162,0.3333333333333333
+L2,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000;Toluene_200,669,0.9581950614949953,0.3333333333333333
+L2,absolute clean-air level,Ammonia_10000;CO_4000;Toluene_200,669,0.9859154929577465,0.3333333333333333
+L3,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000;Toluene_200,896,0.9776659209545114,0.3333333333333333
+L3,absolute clean-air level,Ammonia_10000;CO_4000;Toluene_200,896,0.9910738255033557,0.3333333333333333
+L4,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000;Toluene_200,900,0.9355555555555556,0.3333333333333333
+L4,absolute clean-air level,Ammonia_10000;CO_4000;Toluene_200,900,0.9377777777777778,0.3333333333333333
+L5,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000,593,0.9865089295870777,0.5
+L5,absolute clean-air level,Ammonia_10000;CO_4000,593,0.9915595495393016,0.5
+L6,offset-subtracted pre-release (Dennler),Ammonia_10000;CO_4000,596,0.9966442575138228,0.5
+L6,absolute clean-air level,Ammonia_10000;CO_4000,596,1.0,0.5

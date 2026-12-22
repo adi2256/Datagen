@@ -1,0 +1,781 @@
+split,family,arm,seed,n_test,macro_f1,pass_rate
+combo-1,combo,real only [full],0,429,97.08305056406323,
+combo-1,combo,real only [response],0,429,96.91238455002372,
+combo-1,combo,conventional [full],0,429,93.97745530770783,
+combo-1,combo,conventional [response],0,429,92.63619212118,
+combo-1,combo,resp (same equations) [full],0,429,95.89427662957074,0.6406429391504018
+combo-1,combo,resp (same equations) [response],0,429,95.72115543893824,0.6406429391504018
+combo-1,combo,"resp (same equations), where only [full]",0,429,95.02704424692624,0.613662456946039
+combo-1,combo,"resp (same equations), where only [response]",0,429,95.20413573700954,0.613662456946039
+combo-1,combo,resp (additive) [full],0,429,96.24013454102442,0.7944890929965557
+combo-1,combo,resp (additive) [response],0,429,95.5506977565801,0.7944890929965557
+combo-1,combo,"resp (additive), where only [full]",0,429,97.09956530853164,0.648105625717566
+combo-1,combo,"resp (additive), where only [response]",0,429,96.92696470505147,0.648105625717566
+combo-1,combo,real only [full],1,429,97.43154506865422,
+combo-1,combo,real only [response],1,429,97.4336740903006,
+combo-1,combo,conventional [full],1,429,94.86052361048493,
+combo-1,combo,conventional [response],1,429,95.54789678331565,
+combo-1,combo,resp (same equations) [full],1,429,96.74757040034496,0.6469575200918485
+combo-1,combo,resp (same equations) [response],1,429,96.05744026819552,0.6469575200918485
+combo-1,combo,"resp (same equations), where only [full]",1,429,95.37374361085384,0.6153846153846154
+combo-1,combo,"resp (same equations), where only [response]",1,429,95.37050958734935,0.6153846153846154
+combo-1,combo,resp (additive) [full],1,429,97.2685921215333,0.7956371986222732
+combo-1,combo,resp (additive) [response],1,429,97.26670201484623,0.7956371986222732
+combo-1,combo,"resp (additive), where only [full]",1,429,96.57879602755062,0.6521239954075775
+combo-1,combo,"resp (additive), where only [response]",1,429,96.57879602755062,0.6521239954075775
+combo-1,combo,real only [full],2,429,97.08305056406323,
+combo-1,combo,real only [response],2,429,97.4336740903006,
+combo-1,combo,conventional [full],2,429,95.19703947410659,
+combo-1,combo,conventional [response],2,429,95.19703947410659,
+combo-1,combo,resp (same equations) [full],2,429,95.54976112754798,0.6423650975889782
+combo-1,combo,resp (same equations) [response],2,429,95.72620505521905,0.6423650975889782
+combo-1,combo,"resp (same equations), where only [full]",2,429,95.54976112754798,0.6205510907003444
+combo-1,combo,"resp (same equations), where only [response]",2,429,95.55571733643951,0.6205510907003444
+combo-1,combo,resp (additive) [full],2,429,97.42916761953109,0.7876004592422503
+combo-1,combo,resp (additive) [response],2,429,96.73913942469753,0.7876004592422503
+combo-1,combo,"resp (additive), where only [full]",2,429,96.75215841400467,0.6440872560275546
+combo-1,combo,"resp (additive), where only [response]",2,429,96.57642043640621,0.6440872560275546
+combo-1,combo,real only [full],3,429,97.08305056406323,
+combo-1,combo,real only [response],3,429,97.60483071256552,
+combo-1,combo,conventional [full],3,429,94.50989974834502,
+combo-1,combo,conventional [response],3,429,95.03063461440716,
+combo-1,combo,resp (same equations) [full],3,429,95.72115543893824,0.6521239954075775
+combo-1,combo,resp (same equations) [response],3,429,96.23541887592788,0.6521239954075775
+combo-1,combo,"resp (same equations), where only [full]",3,429,95.37374361085384,0.6084959816303099
+combo-1,combo,"resp (same equations), where only [response]",3,429,95.20413573700954,0.6084959816303099
+combo-1,combo,resp (additive) [full],3,429,97.2685921215333,0.8145809414466131
+combo-1,combo,resp (additive) [response],3,429,96.92696470505147,0.8145809414466131
+combo-1,combo,"resp (additive), where only [full]",3,429,97.09775139020422,0.642939150401837
+combo-1,combo,"resp (additive), where only [response]",3,429,96.92501324854267,0.642939150401837
+combo-1,combo,real only [full],4,429,97.08305056406323,
+combo-1,combo,real only [response],4,429,97.08305056406323,
+combo-1,combo,conventional [full],4,429,95.1975279149192,
+combo-1,combo,conventional [response],4,429,93.82909155178508,
+combo-1,combo,resp (same equations) [full],4,429,95.36709363369296,0.642939150401837
+combo-1,combo,resp (same equations) [response],4,429,94.68357890650316,0.642939150401837
+combo-1,combo,"resp (same equations), where only [full]",4,429,95.03047351148618,0.6274397244546498
+combo-1,combo,"resp (same equations), where only [response]",4,429,95.72115543893824,0.6274397244546498
+combo-1,combo,resp (additive) [full],4,429,95.88719742041573,0.7916188289322618
+combo-1,combo,resp (additive) [response],4,429,96.40078219212938,0.7916188289322618
+combo-1,combo,"resp (additive), where only [full]",4,429,95.88417919986814,0.6509758897818599
+combo-1,combo,"resp (additive), where only [response]",4,429,96.05445162897232,0.6509758897818599
+combo-2,combo,real only [full],0,312,94.17944687268358,
+combo-2,combo,real only [response],0,312,92.70670632362436,
+combo-2,combo,conventional [full],0,312,89.71935200877154,
+combo-2,combo,conventional [response],0,312,90.89116598866687,
+combo-2,combo,resp (same equations) [full],0,312,93.27497169620057,0.6725708502024291
+combo-2,combo,resp (same equations) [response],0,312,94.18123164331456,0.6725708502024291
+combo-2,combo,"resp (same equations), where only [full]",0,312,92.67102339913006,0.6584008097165992
+combo-2,combo,"resp (same equations), where only [response]",0,312,92.974013963234,0.6584008097165992
+combo-2,combo,resp (additive) [full],0,312,96.50766812361016,0.8279352226720648
+combo-2,combo,resp (additive) [response],0,312,95.93797644551822,0.8279352226720648
+combo-2,combo,"resp (additive), where only [full]",0,312,94.48251387275776,0.6968623481781376
+combo-2,combo,"resp (additive), where only [response]",0,312,94.80086367450524,0.6968623481781376
+combo-2,combo,real only [full],1,312,93.59004440868995,
+combo-2,combo,real only [response],1,312,93.88357612822617,
+combo-2,combo,conventional [full],1,312,92.04996110167002,
+combo-2,combo,conventional [response],1,312,93.24287478119231,
+combo-2,combo,resp (same equations) [full],1,312,95.01160490779684,0.7004048582995951
+combo-2,combo,resp (same equations) [response],1,312,94.77374895690328,0.7004048582995951
+combo-2,combo,"resp (same equations), where only [full]",1,312,94.16224752572973,0.6740890688259109
+combo-2,combo,"resp (same equations), where only [response]",1,312,94.11094148199307,0.6740890688259109
+combo-2,combo,resp (additive) [full],1,312,96.17028688771202,0.8481781376518218
+combo-2,combo,resp (additive) [response],1,312,95.8665364288135,0.8481781376518218
+combo-2,combo,"resp (additive), where only [full]",1,312,96.75582255554706,0.7105263157894737
+combo-2,combo,"resp (additive), where only [response]",1,312,95.85001898006405,0.7105263157894737
+combo-2,combo,real only [full],2,312,93.59004440868995,
+combo-2,combo,real only [response],2,312,93.29176914119816,
+combo-2,combo,conventional [full],2,312,89.69161345253299,
+combo-2,combo,conventional [response],2,312,90.89116598866687,
+combo-2,combo,resp (same equations) [full],2,312,93.54405769117248,0.6857287449392713
+combo-2,combo,resp (same equations) [response],2,312,93.57394392851629,0.6857287449392713
+combo-2,combo,"resp (same equations), where only [full]",2,312,93.2588155975663,0.6634615384615384
+combo-2,combo,"resp (same equations), where only [response]",2,312,93.2588155975663,0.6634615384615384
+combo-2,combo,resp (additive) [full],2,312,95.56350357589865,0.8254048582995951
+combo-2,combo,resp (additive) [response],2,312,97.08286595384864,0.8254048582995951
+combo-2,combo,"resp (additive), where only [full]",2,312,96.4709072675549,0.6998987854251012
+combo-2,combo,"resp (additive), where only [response]",2,312,95.59431483061516,0.6998987854251012
+combo-2,combo,real only [full],3,312,93.0074280535058,
+combo-2,combo,real only [response],3,312,94.7760210803689,
+combo-2,combo,conventional [full],3,312,92.35791090629802,
+combo-2,combo,conventional [response],3,312,92.67102339913006,
+combo-2,combo,resp (same equations) [full],3,312,92.93964047319902,0.6918016194331984
+combo-2,combo,resp (same equations) [response],3,312,92.35791090629802,0.6918016194331984
+combo-2,combo,"resp (same equations), where only [full]",3,312,90.89116598866687,0.6624493927125507
+combo-2,combo,"resp (same equations), where only [response]",3,312,90.6310915078167,0.6624493927125507
+combo-2,combo,resp (additive) [full],3,312,95.31376203789996,0.8446356275303644
+combo-2,combo,resp (additive) [response],3,312,95.31376203789996,0.8446356275303644
+combo-2,combo,"resp (additive), where only [full]",3,312,95.89591567852437,0.7105263157894737
+combo-2,combo,"resp (additive), where only [response]",3,312,95.0338739091388,0.7105263157894737
+combo-2,combo,real only [full],4,312,93.27497169620057,
+combo-2,combo,real only [response],4,312,93.0074280535058,
+combo-2,combo,conventional [full],4,312,90.64695902293232,
+combo-2,combo,conventional [response],4,312,89.81976095183643,
+combo-2,combo,resp (same equations) [full],4,312,89.76969898978449,0.6710526315789473
+combo-2,combo,resp (same equations) [response],4,312,90.6310915078167,0.6710526315789473
+combo-2,combo,"resp (same equations), where only [full]",4,312,90.06370714935787,0.6508097165991903
+combo-2,combo,"resp (same equations), where only [response]",4,312,89.18031945302131,0.6508097165991903
+combo-2,combo,resp (additive) [full],4,312,96.18428547237488,0.8238866396761133
+combo-2,combo,resp (additive) [response],4,312,96.22573238975028,0.8238866396761133
+combo-2,combo,"resp (additive), where only [full]",4,312,95.62598459541147,0.6892712550607287
+combo-2,combo,"resp (additive), where only [response]",4,312,95.31876959820292,0.6892712550607287
+combo-3,combo,real only [full],0,520,91.51143874904592,
+combo-3,combo,real only [response],0,520,91.02933298181752,
+combo-3,combo,conventional [full],0,520,94.38576837420767,
+combo-3,combo,conventional [response],0,520,93.71677663174714,
+combo-3,combo,resp (same equations) [full],0,520,93.02328946406958,0.5525641025641026
+combo-3,combo,resp (same equations) [response],0,520,94.07230781225145,0.5525641025641026
+combo-3,combo,"resp (same equations), where only [full]",0,520,93.22899678089708,0.5307692307692308
+combo-3,combo,"resp (same equations), where only [response]",0,520,94.17344428349564,0.5307692307692308
+combo-3,combo,resp (additive) [full],0,520,97.22822774470815,0.6897435897435897
+combo-3,combo,resp (additive) [response],0,520,97.0592592042947,0.6897435897435897
+combo-3,combo,"resp (additive), where only [full]",0,520,97.19746474585186,0.558974358974359
+combo-3,combo,"resp (additive), where only [response]",0,520,97.53323727498766,0.558974358974359
+combo-3,combo,real only [full],1,520,91.15514381253791,
+combo-3,combo,real only [response],1,520,91.19836222418941,
+combo-3,combo,conventional [full],1,520,93.7350039607552,
+combo-3,combo,conventional [response],1,520,94.72120565863369,
+combo-3,combo,resp (same equations) [full],1,520,93.37630037865536,0.5512820512820513
+combo-3,combo,resp (same equations) [response],1,520,93.75783740872032,0.5512820512820513
+combo-3,combo,"resp (same equations), where only [full]",1,520,92.70898767832901,0.5205128205128206
+combo-3,combo,"resp (same equations), where only [response]",1,520,94.76984215373791,0.5205128205128206
+combo-3,combo,resp (additive) [full],1,520,97.53414163250228,0.6993589743589743
+combo-3,combo,resp (additive) [response],1,520,97.37647020495949,0.6993589743589743
+combo-3,combo,"resp (additive), where only [full]",1,520,97.6911817818403,0.5467948717948717
+combo-3,combo,"resp (additive), where only [response]",1,520,97.37647020495949,0.5467948717948717
+combo-3,combo,real only [full],2,520,90.79518918856412,
+combo-3,combo,real only [response],2,520,91.04147442459872,
+combo-3,combo,conventional [full],2,520,93.7350039607552,
+combo-3,combo,conventional [response],2,520,94.08094937960063,
+combo-3,combo,resp (same equations) [full],2,520,94.42368880279982,0.5480769230769231
+combo-3,combo,resp (same equations) [response],2,520,94.25833726036566,0.5480769230769231
+combo-3,combo,"resp (same equations), where only [full]",2,520,93.40178095681625,0.5096153846153846
+combo-3,combo,"resp (same equations), where only [response]",2,520,93.74850955496117,0.5096153846153846
+combo-3,combo,resp (additive) [full],2,520,96.2486981955467,0.683974358974359
+combo-3,combo,resp (additive) [response],2,520,95.59012073297787,0.683974358974359
+combo-3,combo,"resp (additive), where only [full]",2,520,95.44029088102036,0.5307692307692308
+combo-3,combo,"resp (additive), where only [response]",2,520,95.890402631115,0.5307692307692308
+combo-3,combo,real only [full],3,520,91.09572035993679,
+combo-3,combo,real only [response],3,520,91.50013804595076,
+combo-3,combo,conventional [full],3,520,93.92412185515634,
+combo-3,combo,conventional [response],3,520,93.92412185515634,
+combo-3,combo,resp (same equations) [full],3,520,92.47395687613079,0.5544871794871795
+combo-3,combo,resp (same equations) [response],3,520,93.03316854179356,0.5544871794871795
+combo-3,combo,"resp (same equations), where only [full]",3,520,94.07230781225145,0.5134615384615384
+combo-3,combo,"resp (same equations), where only [response]",3,520,94.03073909463627,0.5134615384615384
+combo-3,combo,resp (additive) [full],3,520,96.91683895414167,0.7006410256410256
+combo-3,combo,resp (additive) [response],3,520,97.06919250903846,0.7006410256410256
+combo-3,combo,"resp (additive), where only [full]",3,520,96.91683895414167,0.5448717948717948
+combo-3,combo,"resp (additive), where only [response]",3,520,95.95015291789485,0.5448717948717948
+combo-3,combo,real only [full],4,520,91.15514381253791,
+combo-3,combo,real only [response],4,520,91.04147442459872,
+combo-3,combo,conventional [full],4,520,93.42115166924371,
+combo-3,combo,conventional [response],4,520,94.1097319968721,
+combo-3,combo,resp (same equations) [full],4,520,93.1800655484866,0.5480769230769231
+combo-3,combo,resp (same equations) [response],4,520,92.86626528005839,0.5480769230769231
+combo-3,combo,"resp (same equations), where only [full]",4,520,92.70898767832901,0.5185897435897436
+combo-3,combo,"resp (same equations), where only [response]",4,520,92.6984126984127,0.5185897435897436
+combo-3,combo,resp (additive) [full],4,520,96.91683895414167,0.6993589743589743
+combo-3,combo,resp (additive) [response],4,520,96.91683895414167,0.6993589743589743
+combo-3,combo,"resp (additive), where only [full]",4,520,97.37647020495949,0.5608974358974359
+combo-3,combo,"resp (additive), where only [response]",4,520,96.91683895414167,0.5608974358974359
+combo-4,combo,real only [full],0,507,91.69620708798077,
+combo-4,combo,real only [response],0,507,92.46811688741408,
+combo-4,combo,conventional [full],0,507,94.54975993571685,
+combo-4,combo,conventional [response],0,507,94.28332709731274,
+combo-4,combo,resp (same equations) [full],0,507,92.76159453987988,0.6626733921815889
+combo-4,combo,resp (same equations) [response],0,507,93.35436889606973,0.6626733921815889
+combo-4,combo,"resp (same equations), where only [full]",0,507,93.48817048519497,0.6305170239596469
+combo-4,combo,"resp (same equations), where only [response]",0,507,94.16694039655997,0.6305170239596469
+combo-4,combo,resp (additive) [full],0,507,95.04375314976863,0.7919293820933165
+combo-4,combo,resp (additive) [response],0,507,95.16354554753157,0.7919293820933165
+combo-4,combo,"resp (additive), where only [full]",0,507,94.38305848019422,0.6752837326607818
+combo-4,combo,"resp (additive), where only [response]",0,507,95.19426268899487,0.6752837326607818
+combo-4,combo,real only [full],1,507,92.0485430440479,
+combo-4,combo,real only [response],1,507,92.46811688741408,
+combo-4,combo,conventional [full],1,507,94.06113553881318,
+combo-4,combo,conventional [response],1,507,95.04054074898761,
+combo-4,combo,resp (same equations) [full],1,507,93.07775240034964,0.6683480453972257
+combo-4,combo,resp (same equations) [response],1,507,93.23615594966901,0.6683480453972257
+combo-4,combo,"resp (same equations), where only [full]",1,507,93.23615594966901,0.6286254728877679
+combo-4,combo,"resp (same equations), where only [response]",1,507,93.4147093276054,0.6286254728877679
+combo-4,combo,resp (additive) [full],1,507,96.11680589941459,0.8127364438839849
+combo-4,combo,resp (additive) [response],1,507,96.11680589941459,0.8127364438839849
+combo-4,combo,"resp (additive), where only [full]",1,507,94.04973438604488,0.6790668348045398
+combo-4,combo,"resp (additive), where only [response]",1,507,94.71278951765925,0.6790668348045398
+combo-4,combo,real only [full],2,507,92.0485430440479,
+combo-4,combo,real only [response],2,507,91.26641740964433,
+combo-4,combo,conventional [full],2,507,92.96253293349088,
+combo-4,combo,conventional [response],2,507,94.61104028823911,
+combo-4,combo,resp (same equations) [full],2,507,93.76144622641768,0.6412358133669609
+combo-4,combo,resp (same equations) [response],2,507,92.78316789515378,0.6412358133669609
+combo-4,combo,"resp (same equations), where only [full]",2,507,93.57312500992796,0.6008827238335435
+combo-4,combo,"resp (same equations), where only [response]",2,507,93.6009016056197,0.6008827238335435
+combo-4,combo,resp (additive) [full],2,507,96.93605957896723,0.807061790668348
+combo-4,combo,resp (additive) [response],2,507,97.3526875192214,0.807061790668348
+combo-4,combo,"resp (additive), where only [full]",2,507,95.24646174355973,0.6538461538461539
+combo-4,combo,"resp (additive), where only [response]",2,507,95.99226558457475,0.6538461538461539
+combo-4,combo,real only [full],3,507,92.20711447248662,
+combo-4,combo,real only [response],3,507,92.55542085136958,
+combo-4,combo,conventional [full],3,507,94.22394598865188,
+combo-4,combo,conventional [response],3,507,94.55366747721386,
+combo-4,combo,resp (same equations) [full],3,507,92.19846154330966,0.6576292559899117
+combo-4,combo,resp (same equations) [response],3,507,92.88431838459616,0.6576292559899117
+combo-4,combo,"resp (same equations), where only [full]",3,507,92.66797387476032,0.6273644388398487
+combo-4,combo,"resp (same equations), where only [response]",3,507,92.60382912556825,0.6273644388398487
+combo-4,combo,resp (additive) [full],3,507,95.82658613095263,0.8045397225725095
+combo-4,combo,resp (additive) [response],3,507,95.35872923905254,0.8045397225725095
+combo-4,combo,"resp (additive), where only [full]",3,507,95.40310647530342,0.6740226986128626
+combo-4,combo,"resp (additive), where only [response]",3,507,96.60883835192752,0.6740226986128626
+combo-4,combo,real only [full],4,507,92.12435527280606,
+combo-4,combo,real only [response],4,507,91.42501419743215,
+combo-4,combo,conventional [full],4,507,93.23615594966901,
+combo-4,combo,conventional [response],4,507,93.60364044091467,
+combo-4,combo,resp (same equations) [full],4,507,92.91956711932747,0.6551071878940732
+combo-4,combo,resp (same equations) [response],4,507,93.91945739439808,0.6551071878940732
+combo-4,combo,"resp (same equations), where only [full]",4,507,93.74799005693997,0.6311475409836066
+combo-4,combo,"resp (same equations), where only [response]",4,507,93.91945739439808,0.6311475409836066
+combo-4,combo,resp (additive) [full],4,507,94.88507236600078,0.7950819672131147
+combo-4,combo,resp (additive) [response],4,507,95.08727534471512,0.7950819672131147
+combo-4,combo,"resp (additive), where only [full]",4,507,94.60496768189076,0.6778058007566204
+combo-4,combo,"resp (additive), where only [response]",4,507,94.5623096737911,0.6778058007566204
+daytied-1,daytied,real only [full],0,445,60.859941267616676,
+daytied-1,daytied,real only [response],0,445,89.76274014272704,
+daytied-1,daytied,conventional [full],0,445,38.0314683484456,
+daytied-1,daytied,conventional [response],0,445,89.19709199074516,
+daytied-1,daytied,resp (same equations) [full],0,445,88.41893433567675,0.3439024390243902
+daytied-1,daytied,resp (same equations) [response],0,445,89.2160241938536,0.3439024390243902
+daytied-1,daytied,"resp (same equations), where only [full]",0,445,88.89280071629906,0.4
+daytied-1,daytied,"resp (same equations), where only [response]",0,445,89.71610331402134,0.4
+daytied-1,daytied,resp (additive) [full],0,445,89.52479104443977,0.45121951219512196
+daytied-1,daytied,resp (additive) [response],0,445,90.15513085924984,0.45121951219512196
+daytied-1,daytied,"resp (additive), where only [full]",0,445,89.30102516309412,0.4
+daytied-1,daytied,"resp (additive), where only [response]",0,445,89.46263560494933,0.4
+daytied-1,daytied,real only [full],1,445,58.828139406232715,
+daytied-1,daytied,real only [response],1,445,89.76274014272704,
+daytied-1,daytied,conventional [full],1,445,25.40209007870699,
+daytied-1,daytied,conventional [response],1,445,89.04341700366331,
+daytied-1,daytied,resp (same equations) [full],1,445,88.65269491761298,0.36585365853658536
+daytied-1,daytied,resp (same equations) [response],1,445,88.97601427596703,0.36585365853658536
+daytied-1,daytied,"resp (same equations), where only [full]",1,445,88.81665177241585,0.4024390243902439
+daytied-1,daytied,"resp (same equations), where only [response]",1,445,89.1394951163667,0.4024390243902439
+daytied-1,daytied,resp (additive) [full],1,445,89.31503206836953,0.4219512195121951
+daytied-1,daytied,resp (additive) [response],1,445,90.14602025474466,0.4219512195121951
+daytied-1,daytied,"resp (additive), where only [full]",1,445,88.9675882779331,0.375609756097561
+daytied-1,daytied,"resp (additive), where only [response]",1,445,88.72030407881188,0.375609756097561
+daytied-1,daytied,real only [full],2,445,59.26967940760098,
+daytied-1,daytied,real only [response],2,445,89.76274014272704,
+daytied-1,daytied,conventional [full],2,445,38.43269106805902,
+daytied-1,daytied,conventional [response],2,445,89.71610331402134,
+daytied-1,daytied,resp (same equations) [full],2,445,89.30102516309412,0.32439024390243903
+daytied-1,daytied,resp (same equations) [response],2,445,88.97601427596703,0.32439024390243903
+daytied-1,daytied,"resp (same equations), where only [full]",2,445,89.1394951163667,0.35853658536585364
+daytied-1,daytied,"resp (same equations), where only [response]",2,445,88.73131410265694,0.35853658536585364
+daytied-1,daytied,resp (additive) [full],2,445,88.569902726673,0.4146341463414634
+daytied-1,daytied,resp (additive) [response],2,445,89.51473780976784,0.4146341463414634
+daytied-1,daytied,"resp (additive), where only [full]",2,445,88.89280071629906,0.3439024390243902
+daytied-1,daytied,"resp (additive), where only [response]",2,445,89.60063148520567,0.3439024390243902
+daytied-1,daytied,real only [full],3,445,61.06801438603953,
+daytied-1,daytied,real only [response],3,445,89.60063148520567,
+daytied-1,daytied,conventional [full],3,445,26.98108192862841,
+daytied-1,daytied,conventional [response],3,445,89.05436869787849,
+daytied-1,daytied,resp (same equations) [full],3,445,89.6140010207003,0.33902439024390246
+daytied-1,daytied,resp (same equations) [response],3,445,89.3777733676626,0.33902439024390246
+daytied-1,daytied,"resp (same equations), where only [full]",3,445,88.73131410265694,0.3902439024390244
+daytied-1,daytied,"resp (same equations), where only [response]",3,445,89.05436869787849,0.3902439024390244
+daytied-1,daytied,resp (additive) [full],3,445,90.8045252599011,0.4219512195121951
+daytied-1,daytied,resp (additive) [response],3,445,91.82541650431558,0.4219512195121951
+daytied-1,daytied,"resp (additive), where only [full]",3,445,89.62433257055683,0.36829268292682926
+daytied-1,daytied,"resp (additive), where only [response]",3,445,89.2160241938536,0.36829268292682926
+daytied-1,daytied,real only [full],4,445,60.12041598248496,
+daytied-1,daytied,real only [response],4,445,89.62433257055683,
+daytied-1,daytied,conventional [full],4,445,29.64863315378779,
+daytied-1,daytied,conventional [response],4,445,87.86814803727337,
+daytied-1,daytied,resp (same equations) [full],4,445,88.81430725534557,0.3195121951219512
+daytied-1,daytied,resp (same equations) [response],4,445,89.2160241938536,0.3195121951219512
+daytied-1,daytied,"resp (same equations), where only [full]",4,445,89.05436869787849,0.3829268292682927
+daytied-1,daytied,"resp (same equations), where only [response]",4,445,89.05436869787849,0.3829268292682927
+daytied-1,daytied,resp (additive) [full],4,445,88.74275800105339,0.4219512195121951
+daytied-1,daytied,resp (additive) [response],4,445,88.08605894789206,0.4219512195121951
+daytied-1,daytied,"resp (additive), where only [full]",4,445,88.79109824323879,0.3780487804878049
+daytied-1,daytied,"resp (additive), where only [response]",4,445,89.67665729755136,0.3780487804878049
+daytied-2,daytied,real only [full],0,430,45.30441991403569,
+daytied-2,daytied,real only [response],0,430,88.28595972483816,
+daytied-2,daytied,conventional [full],0,430,31.859496913436107,
+daytied-2,daytied,conventional [response],0,430,82.5519579901465,
+daytied-2,daytied,resp (same equations) [full],0,430,84.12292930768176,0.4681818181818182
+daytied-2,daytied,resp (same equations) [response],0,430,87.06357653224211,0.4681818181818182
+daytied-2,daytied,"resp (same equations), where only [full]",0,430,86.28146681244027,0.45454545454545453
+daytied-2,daytied,"resp (same equations), where only [response]",0,430,85.76069552087276,0.45454545454545453
+daytied-2,daytied,resp (additive) [full],0,430,87.46806419914837,0.6204545454545455
+daytied-2,daytied,resp (additive) [response],0,430,87.48021326910828,0.6204545454545455
+daytied-2,daytied,"resp (additive), where only [full]",0,430,85.69651970181339,0.47954545454545455
+daytied-2,daytied,"resp (additive), where only [response]",0,430,85.14759535655058,0.47954545454545455
+daytied-2,daytied,real only [full],1,430,49.14264763780107,
+daytied-2,daytied,real only [response],1,430,87.72301383002095,
+daytied-2,daytied,conventional [full],1,430,28.8862706888054,
+daytied-2,daytied,conventional [response],1,430,84.04539894164941,
+daytied-2,daytied,resp (same equations) [full],1,430,84.75064674160078,0.45681818181818185
+daytied-2,daytied,resp (same equations) [response],1,430,84.97174694053446,0.45681818181818185
+daytied-2,daytied,"resp (same equations), where only [full]",1,430,83.66113780672376,0.47045454545454546
+daytied-2,daytied,"resp (same equations), where only [response]",1,430,84.76056963960191,0.47045454545454546
+daytied-2,daytied,resp (additive) [full],1,430,86.97264270668428,0.6545454545454545
+daytied-2,daytied,resp (additive) [response],1,430,87.40335033741026,0.6545454545454545
+daytied-2,daytied,"resp (additive), where only [full]",1,430,81.26091207486556,0.5022727272727273
+daytied-2,daytied,"resp (additive), where only [response]",1,430,83.09066292891251,0.5022727272727273
+daytied-2,daytied,real only [full],2,430,49.614916738204414,
+daytied-2,daytied,real only [response],2,430,86.56173848226828,
+daytied-2,daytied,conventional [full],2,430,31.3200452722253,
+daytied-2,daytied,conventional [response],2,430,85.82485300768883,
+daytied-2,daytied,resp (same equations) [full],2,430,86.85428777308778,0.42045454545454547
+daytied-2,daytied,resp (same equations) [response],2,430,87.55134006265229,0.42045454545454547
+daytied-2,daytied,"resp (same equations), where only [full]",2,430,82.73133028108961,0.44772727272727275
+daytied-2,daytied,"resp (same equations), where only [response]",2,430,84.10907225577745,0.44772727272727275
+daytied-2,daytied,resp (additive) [full],2,430,85.6874807231513,0.6045454545454545
+daytied-2,daytied,resp (additive) [response],2,430,86.23316912972085,0.6045454545454545
+daytied-2,daytied,"resp (additive), where only [full]",2,430,83.99158624102944,0.4863636363636364
+daytied-2,daytied,"resp (additive), where only [response]",2,430,85.90228114037637,0.4863636363636364
+daytied-2,daytied,real only [full],3,430,45.42886154153918,
+daytied-2,daytied,real only [response],3,430,87.72301383002095,
+daytied-2,daytied,conventional [full],3,430,29.29537420959067,
+daytied-2,daytied,conventional [response],3,430,87.44386923402213,
+daytied-2,daytied,resp (same equations) [full],3,430,83.51665480328508,0.4659090909090909
+daytied-2,daytied,resp (same equations) [response],3,430,84.50811022065152,0.4659090909090909
+daytied-2,daytied,"resp (same equations), where only [full]",3,430,83.16627477917801,0.48409090909090907
+daytied-2,daytied,"resp (same equations), where only [response]",3,430,86.83299416632751,0.48409090909090907
+daytied-2,daytied,resp (additive) [full],3,430,87.5045998029869,0.6909090909090909
+daytied-2,daytied,resp (additive) [response],3,430,88.39728353140916,0.6909090909090909
+daytied-2,daytied,"resp (additive), where only [full]",3,430,84.43504594820385,0.509090909090909
+daytied-2,daytied,"resp (additive), where only [response]",3,430,85.52681713181225,0.509090909090909
+daytied-2,daytied,real only [full],4,430,48.07202239549628,
+daytied-2,daytied,real only [response],4,430,87.14843311151611,
+daytied-2,daytied,conventional [full],4,430,29.609080585658187,
+daytied-2,daytied,conventional [response],4,430,85.5272339600698,
+daytied-2,daytied,resp (same equations) [full],4,430,83.55475142029967,0.42954545454545456
+daytied-2,daytied,resp (same equations) [response],4,430,87.56019439131393,0.42954545454545456
+daytied-2,daytied,"resp (same equations), where only [full]",4,430,83.22498309760448,0.4590909090909091
+daytied-2,daytied,"resp (same equations), where only [response]",4,430,85.58008554398043,0.4590909090909091
+daytied-2,daytied,resp (additive) [full],4,430,86.7168658352599,0.6522727272727272
+daytied-2,daytied,resp (additive) [response],4,430,85.86804067206299,0.6522727272727272
+daytied-2,daytied,"resp (additive), where only [full]",4,430,83.22498309760448,0.4909090909090909
+daytied-2,daytied,"resp (additive), where only [response]",4,430,85.67852437417655,0.4909090909090909
+daytied-3,daytied,real only [full],0,425,79.6416304613026,
+daytied-3,daytied,real only [response],0,425,88.52816440005667,
+daytied-3,daytied,conventional [full],0,425,42.69921048588212,
+daytied-3,daytied,conventional [response],0,425,87.27254048077292,
+daytied-3,daytied,resp (same equations) [full],0,425,85.70340091645335,0.44222222222222224
+daytied-3,daytied,resp (same equations) [response],0,425,86.95403365354656,0.44222222222222224
+daytied-3,daytied,"resp (same equations), where only [full]",0,425,87.59586797682036,0.4311111111111111
+daytied-3,daytied,"resp (same equations), where only [response]",0,425,88.31994226241265,0.4311111111111111
+daytied-3,daytied,resp (additive) [full],0,425,85.83842004869811,0.5088888888888888
+daytied-3,daytied,resp (additive) [response],0,425,87.53289632004004,0.5088888888888888
+daytied-3,daytied,"resp (additive), where only [full]",0,425,86.697965571205,0.4711111111111111
+daytied-3,daytied,"resp (additive), where only [response]",0,425,87.16194603518547,0.4711111111111111
+daytied-3,daytied,real only [full],1,425,80.0087534450292,
+daytied-3,daytied,real only [response],1,425,89.00571505283548,
+daytied-3,daytied,conventional [full],1,425,42.142922146829534,
+daytied-3,daytied,conventional [response],1,425,87.03079253241066,
+daytied-3,daytied,resp (same equations) [full],1,425,83.93269363147665,0.48444444444444446
+daytied-3,daytied,resp (same equations) [response],1,425,86.33733409944429,0.48444444444444446
+daytied-3,daytied,"resp (same equations), where only [full]",1,425,86.86806339867564,0.45555555555555555
+daytied-3,daytied,"resp (same equations), where only [response]",1,425,89.12774512980364,0.45555555555555555
+daytied-3,daytied,resp (additive) [full],1,425,89.05354440012377,0.5222222222222223
+daytied-3,daytied,resp (additive) [response],1,425,88.98717759632694,0.5222222222222223
+daytied-3,daytied,"resp (additive), where only [full]",1,425,86.38683390701759,0.47555555555555556
+daytied-3,daytied,"resp (additive), where only [response]",1,425,87.78770032145287,0.47555555555555556
+daytied-3,daytied,real only [full],2,425,77.50422300185332,
+daytied-3,daytied,real only [response],2,425,89.1795449058682,
+daytied-3,daytied,conventional [full],2,425,41.85176301926916,
+daytied-3,daytied,conventional [response],2,425,86.9195786082916,
+daytied-3,daytied,resp (same equations) [full],2,425,85.62174074550312,0.43555555555555553
+daytied-3,daytied,resp (same equations) [response],2,425,87.45376121463079,0.43555555555555553
+daytied-3,daytied,"resp (same equations), where only [full]",2,425,88.149138125097,0.3933333333333333
+daytied-3,daytied,"resp (same equations), where only [response]",2,425,89.69046321606363,0.3933333333333333
+daytied-3,daytied,resp (additive) [full],2,425,89.68760007116173,0.4488888888888889
+daytied-3,daytied,resp (additive) [response],2,425,90.06300317775727,0.4488888888888889
+daytied-3,daytied,"resp (additive), where only [full]",2,425,87.11510711510712,0.4111111111111111
+daytied-3,daytied,"resp (additive), where only [response]",2,425,89.3945436588715,0.4111111111111111
+daytied-3,daytied,real only [full],3,425,78.22783591686496,
+daytied-3,daytied,real only [response],3,425,88.54428815238742,
+daytied-3,daytied,conventional [full],3,425,41.499408721359934,
+daytied-3,daytied,conventional [response],3,425,88.59368739120438,
+daytied-3,daytied,resp (same equations) [full],3,425,85.72011028076983,0.44222222222222224
+daytied-3,daytied,resp (same equations) [response],3,425,86.29033941079753,0.44222222222222224
+daytied-3,daytied,"resp (same equations), where only [full]",3,425,87.90667383781404,0.4311111111111111
+daytied-3,daytied,"resp (same equations), where only [response]",3,425,88.20107159844436,0.4311111111111111
+daytied-3,daytied,resp (additive) [full],3,425,88.80883838024867,0.5155555555555555
+daytied-3,daytied,resp (additive) [response],3,425,88.6583522297808,0.5155555555555555
+daytied-3,daytied,"resp (additive), where only [full]",3,425,88.55680554259658,0.4533333333333333
+daytied-3,daytied,"resp (additive), where only [response]",3,425,88.01507184766444,0.4533333333333333
+daytied-3,daytied,real only [full],4,425,78.96128494265446,
+daytied-3,daytied,real only [response],4,425,88.28224987351706,
+daytied-3,daytied,conventional [full],4,425,41.31207965769854,
+daytied-3,daytied,conventional [response],4,425,89.37705298277847,
+daytied-3,daytied,resp (same equations) [full],4,425,86.46222586900552,0.44
+daytied-3,daytied,resp (same equations) [response],4,425,86.75676758462126,0.44
+daytied-3,daytied,"resp (same equations), where only [full]",4,425,87.07898795623437,0.38666666666666666
+daytied-3,daytied,"resp (same equations), where only [response]",4,425,87.90827205082459,0.38666666666666666
+daytied-3,daytied,resp (additive) [full],4,425,88.41056895281704,0.46
+daytied-3,daytied,resp (additive) [response],4,425,88.11309535855708,0.46
+daytied-3,daytied,"resp (additive), where only [full]",4,425,86.55114203679162,0.4022222222222222
+daytied-3,daytied,"resp (additive), where only [response]",4,425,87.79232331974947,0.4022222222222222
+newdays-1,newdays,real only [full],0,500,88.04681255809075,
+newdays-1,newdays,real only [response],0,500,89.26221768201779,
+newdays-1,newdays,conventional [full],0,500,92.65476021542433,
+newdays-1,newdays,conventional [response],0,500,90.87939110070256,
+newdays-1,newdays,resp (same equations) [full],0,500,88.9239547956891,0.41
+newdays-1,newdays,resp (same equations) [response],0,500,87.60715598955927,0.41
+newdays-1,newdays,"resp (same equations), where only [full]",0,500,87.31629019817356,0.36666666666666664
+newdays-1,newdays,"resp (same equations), where only [response]",0,500,88.43732756776235,0.36666666666666664
+newdays-1,newdays,resp (additive) [full],0,500,89.06627736740994,0.5333333333333333
+newdays-1,newdays,resp (additive) [response],0,500,88.85980855446505,0.5333333333333333
+newdays-1,newdays,"resp (additive), where only [full]",0,500,86.50002708024314,0.37666666666666665
+newdays-1,newdays,"resp (additive), where only [response]",0,500,88.49730393961278,0.37666666666666665
+newdays-1,newdays,real only [full],1,500,88.43303964841557,
+newdays-1,newdays,real only [response],1,500,88.9579589178372,
+newdays-1,newdays,conventional [full],1,500,92.20191934096489,
+newdays-1,newdays,conventional [response],1,500,93.12196343826514,
+newdays-1,newdays,resp (same equations) [full],1,500,90.27379463976641,0.4166666666666667
+newdays-1,newdays,resp (same equations) [response],1,500,90.56751182253406,0.4166666666666667
+newdays-1,newdays,"resp (same equations), where only [full]",1,500,90.50372741497544,0.38666666666666666
+newdays-1,newdays,"resp (same equations), where only [response]",1,500,90.71445137816818,0.38666666666666666
+newdays-1,newdays,resp (additive) [full],1,500,89.85469835549719,0.5533333333333333
+newdays-1,newdays,resp (additive) [response],1,500,89.04818258405246,0.5533333333333333
+newdays-1,newdays,"resp (additive), where only [full]",1,500,90.14769014769014,0.4
+newdays-1,newdays,"resp (additive), where only [response]",1,500,90.35199527951082,0.4
+newdays-1,newdays,real only [full],2,500,88.64173676777901,
+newdays-1,newdays,real only [response],2,500,89.27332019302192,
+newdays-1,newdays,conventional [full],2,500,93.66547627417191,
+newdays-1,newdays,conventional [response],2,500,93.08833674039944,
+newdays-1,newdays,resp (same equations) [full],2,500,88.40962225947531,0.38333333333333336
+newdays-1,newdays,resp (same equations) [response],2,500,89.54405922004533,0.38333333333333336
+newdays-1,newdays,"resp (same equations), where only [full]",2,500,88.63595208797777,0.32666666666666666
+newdays-1,newdays,"resp (same equations), where only [response]",2,500,89.5125050383721,0.32666666666666666
+newdays-1,newdays,resp (additive) [full],2,500,89.42954779716176,0.5066666666666667
+newdays-1,newdays,resp (additive) [response],2,500,89.88086268743665,0.5066666666666667
+newdays-1,newdays,"resp (additive), where only [full]",2,500,91.41059720007088,0.36
+newdays-1,newdays,"resp (additive), where only [response]",2,500,90.85186278789124,0.36
+newdays-1,newdays,real only [full],3,500,88.04681255809075,
+newdays-1,newdays,real only [response],3,500,88.11533785577946,
+newdays-1,newdays,conventional [full],3,500,91.22768907715145,
+newdays-1,newdays,conventional [response],3,500,92.30794205209634,
+newdays-1,newdays,resp (same equations) [full],3,500,88.44464492079368,0.35333333333333333
+newdays-1,newdays,resp (same equations) [response],3,500,87.67682771640554,0.35333333333333333
+newdays-1,newdays,"resp (same equations), where only [full]",3,500,87.86029512192391,0.33
+newdays-1,newdays,"resp (same equations), where only [response]",3,500,88.1638802584653,0.33
+newdays-1,newdays,resp (additive) [full],3,500,89.25937745830554,0.49666666666666665
+newdays-1,newdays,resp (additive) [response],3,500,88.85657776467556,0.49666666666666665
+newdays-1,newdays,"resp (additive), where only [full]",3,500,87.6224107995309,0.36
+newdays-1,newdays,"resp (additive), where only [response]",3,500,87.85376398945074,0.36
+newdays-1,newdays,real only [full],4,500,88.79995804807835,
+newdays-1,newdays,real only [response],4,500,89.10436263819723,
+newdays-1,newdays,conventional [full],4,500,92.11212601558304,
+newdays-1,newdays,conventional [response],4,500,91.41902083078554,
+newdays-1,newdays,resp (same equations) [full],4,500,88.66536635908732,0.38
+newdays-1,newdays,resp (same equations) [response],4,500,89.10436263819723,0.38
+newdays-1,newdays,"resp (same equations), where only [full]",4,500,89.3947268947269,0.33
+newdays-1,newdays,"resp (same equations), where only [response]",4,500,89.31649433955407,0.33
+newdays-1,newdays,resp (additive) [full],4,500,90.01327401020653,0.51
+newdays-1,newdays,resp (additive) [response],4,500,88.43303964841557,0.51
+newdays-1,newdays,"resp (additive), where only [full]",4,500,90.0326753210289,0.35
+newdays-1,newdays,"resp (additive), where only [response]",4,500,89.12685004692801,0.35
+newdays-2,newdays,real only [full],0,500,86.05055975434168,
+newdays-2,newdays,real only [response],0,500,86.11375159625513,
+newdays-2,newdays,conventional [full],0,500,87.11723545477625,
+newdays-2,newdays,conventional [response],0,500,88.2050849126954,
+newdays-2,newdays,resp (same equations) [full],0,500,85.3781783977213,0.39666666666666667
+newdays-2,newdays,resp (same equations) [response],0,500,86.1289710763395,0.39666666666666667
+newdays-2,newdays,"resp (same equations), where only [full]",0,500,85.1140301927417,0.3566666666666667
+newdays-2,newdays,"resp (same equations), where only [response]",0,500,85.1140301927417,0.3566666666666667
+newdays-2,newdays,resp (additive) [full],0,500,87.23600167678313,0.5133333333333333
+newdays-2,newdays,resp (additive) [response],0,500,87.59677954799905,0.5133333333333333
+newdays-2,newdays,"resp (additive), where only [full]",0,500,84.65426017803966,0.38666666666666666
+newdays-2,newdays,"resp (additive), where only [response]",0,500,85.25925925925927,0.38666666666666666
+newdays-2,newdays,real only [full],1,500,86.34224915689447,
+newdays-2,newdays,real only [response],1,500,85.91366953932567,
+newdays-2,newdays,conventional [full],1,500,87.88970368245788,
+newdays-2,newdays,conventional [response],1,500,88.4024026418429,
+newdays-2,newdays,resp (same equations) [full],1,500,86.002486926842,0.38333333333333336
+newdays-2,newdays,resp (same equations) [response],1,500,84.45649640771592,0.38333333333333336
+newdays-2,newdays,"resp (same equations), where only [full]",1,500,85.04266368684469,0.35333333333333333
+newdays-2,newdays,"resp (same equations), where only [response]",1,500,86.23515175948789,0.35333333333333333
+newdays-2,newdays,resp (additive) [full],1,500,87.24478396024658,0.5066666666666667
+newdays-2,newdays,resp (additive) [response],1,500,87.09829440674145,0.5066666666666667
+newdays-2,newdays,"resp (additive), where only [full]",1,500,85.09601093870756,0.37
+newdays-2,newdays,"resp (additive), where only [response]",1,500,86.95922813569872,0.37
+newdays-2,newdays,real only [full],2,500,86.39713968302196,
+newdays-2,newdays,real only [response],2,500,86.19643419896875,
+newdays-2,newdays,conventional [full],2,500,87.94090231170767,
+newdays-2,newdays,conventional [response],2,500,87.42701166406371,
+newdays-2,newdays,resp (same equations) [full],2,500,85.71171890759973,0.33
+newdays-2,newdays,resp (same equations) [response],2,500,84.60614822722596,0.33
+newdays-2,newdays,"resp (same equations), where only [full]",2,500,84.46736400194631,0.30333333333333334
+newdays-2,newdays,"resp (same equations), where only [response]",2,500,83.42851479613262,0.30333333333333334
+newdays-2,newdays,resp (additive) [full],2,500,87.79375732395866,0.5
+newdays-2,newdays,resp (additive) [response],2,500,86.35546450951907,0.5
+newdays-2,newdays,"resp (additive), where only [full]",2,500,86.35546450951907,0.36
+newdays-2,newdays,"resp (additive), where only [response]",2,500,86.00736714027728,0.36
+newdays-2,newdays,real only [full],3,500,86.29295162352942,
+newdays-2,newdays,real only [response],3,500,87.610547438223,
+newdays-2,newdays,conventional [full],3,500,88.35251652907546,
+newdays-2,newdays,conventional [response],3,500,88.35251652907546,
+newdays-2,newdays,resp (same equations) [full],3,500,87.15683924576541,0.36666666666666664
+newdays-2,newdays,resp (same equations) [response],3,500,85.74030203337783,0.36666666666666664
+newdays-2,newdays,"resp (same equations), where only [full]",3,500,85.59369356426187,0.33
+newdays-2,newdays,"resp (same equations), where only [response]",3,500,85.6125356125356,0.33
+newdays-2,newdays,resp (additive) [full],3,500,85.74030203337783,0.51
+newdays-2,newdays,resp (additive) [response],3,500,86.03327161649574,0.51
+newdays-2,newdays,"resp (additive), where only [full]",3,500,85.59369356426187,0.36666666666666664
+newdays-2,newdays,"resp (additive), where only [response]",3,500,85.17381796244626,0.36666666666666664
+newdays-2,newdays,real only [full],4,500,86.05055975434168,
+newdays-2,newdays,real only [response],4,500,86.05055975434168,
+newdays-2,newdays,conventional [full],4,500,87.79959957222857,
+newdays-2,newdays,conventional [response],4,500,87.64621375529585,
+newdays-2,newdays,resp (same equations) [full],4,500,85.32978396388992,0.36333333333333334
+newdays-2,newdays,resp (same equations) [response],4,500,85.8651571739807,0.36333333333333334
+newdays-2,newdays,"resp (same equations), where only [full]",4,500,86.15631960885105,0.31333333333333335
+newdays-2,newdays,"resp (same equations), where only [response]",4,500,86.15631960885105,0.31333333333333335
+newdays-2,newdays,resp (additive) [full],4,500,86.51916827533795,0.4866666666666667
+newdays-2,newdays,resp (additive) [response],4,500,85.8651571739807,0.4866666666666667
+newdays-2,newdays,"resp (additive), where only [full]",4,500,86.15631960885105,0.36
+newdays-2,newdays,"resp (additive), where only [response]",4,500,85.09279191816864,0.36
+newdays-3,newdays,real only [full],0,500,95.27866337888135,
+newdays-3,newdays,real only [response],0,500,95.27380606229167,
+newdays-3,newdays,conventional [full],0,500,96.79234178091677,
+newdays-3,newdays,conventional [response],0,500,96.18518518518519,
+newdays-3,newdays,resp (same equations) [full],0,500,96.63190567177018,0.24333333333333335
+newdays-3,newdays,resp (same equations) [response],0,500,96.77982026955154,0.24333333333333335
+newdays-3,newdays,"resp (same equations), where only [full]",0,500,96.48412698412699,0.23
+newdays-3,newdays,"resp (same equations), where only [response]",0,500,96.92228853921746,0.23
+newdays-3,newdays,resp (additive) [full],0,500,95.43033798352947,0.43333333333333335
+newdays-3,newdays,resp (additive) [response],0,500,95.57740116228656,0.43333333333333335
+newdays-3,newdays,"resp (additive), where only [full]",0,500,96.04263679222106,0.21333333333333335
+newdays-3,newdays,"resp (additive), where only [response]",0,500,96.64543773611625,0.21333333333333335
+newdays-3,newdays,real only [full],1,500,94.34387053197216,
+newdays-3,newdays,real only [response],1,500,94.95428769572044,
+newdays-3,newdays,conventional [full],1,500,95.73307030472232,
+newdays-3,newdays,conventional [response],1,500,96.94310670848401,
+newdays-3,newdays,resp (same equations) [full],1,500,96.34437946718647,0.2
+newdays-3,newdays,resp (same equations) [response],1,500,96.79573831014986,0.2
+newdays-3,newdays,"resp (same equations), where only [full]",1,500,95.89204485902945,0.2
+newdays-3,newdays,"resp (same equations), where only [response]",1,500,96.34437946718647,0.2
+newdays-3,newdays,resp (additive) [full],1,500,94.81347812511571,0.4266666666666667
+newdays-3,newdays,resp (additive) [response],1,500,94.96419437340154,0.4266666666666667
+newdays-3,newdays,"resp (additive), where only [full]",1,500,96.04973480730587,0.20333333333333334
+newdays-3,newdays,"resp (additive), where only [response]",1,500,96.50134204691328,0.20333333333333334
+newdays-3,newdays,real only [full],2,500,94.81278256542454,
+newdays-3,newdays,real only [response],2,500,94.96967190515578,
+newdays-3,newdays,conventional [full],2,500,95.10585084945684,
+newdays-3,newdays,conventional [response],2,500,96.48488796248046,
+newdays-3,newdays,resp (same equations) [full],2,500,94.47813503369059,0.16666666666666666
+newdays-3,newdays,resp (same equations) [response],2,500,94.77978681165933,0.16666666666666666
+newdays-3,newdays,"resp (same equations), where only [full]",2,500,94.17025921826911,0.15666666666666668
+newdays-3,newdays,"resp (same equations), where only [response]",2,500,94.62904271980848,0.15666666666666668
+newdays-3,newdays,resp (additive) [full],2,500,95.58264747923002,0.39666666666666667
+newdays-3,newdays,resp (additive) [response],2,500,95.58264747923002,0.39666666666666667
+newdays-3,newdays,"resp (additive), where only [full]",2,500,95.59037916167644,0.18666666666666668
+newdays-3,newdays,"resp (additive), where only [response]",2,500,95.58264747923002,0.18666666666666668
+newdays-3,newdays,real only [full],3,500,95.27866337888135,
+newdays-3,newdays,real only [response],3,500,96.17844595613182,
+newdays-3,newdays,conventional [full],3,500,95.26092639954533,
+newdays-3,newdays,conventional [response],3,500,96.02633836182223,
+newdays-3,newdays,resp (same equations) [full],3,500,95.27693133579375,0.19333333333333333
+newdays-3,newdays,resp (same equations) [response],3,500,96.33000021225638,0.19333333333333333
+newdays-3,newdays,"resp (same equations), where only [full]",3,500,96.62492159414643,0.17666666666666667
+newdays-3,newdays,"resp (same equations), where only [response]",3,500,97.21284804680246,0.17666666666666667
+newdays-3,newdays,resp (additive) [full],3,500,95.10641389909713,0.47
+newdays-3,newdays,resp (additive) [response],3,500,95.25834061848202,0.47
+newdays-3,newdays,"resp (additive), where only [full]",3,500,95.59037916167644,0.20666666666666667
+newdays-3,newdays,"resp (additive), where only [response]",3,500,95.89204485902945,0.20666666666666667
+newdays-3,newdays,real only [full],4,500,94.97473693969313,
+newdays-3,newdays,real only [response],4,500,94.64209367382523,
+newdays-3,newdays,conventional [full],4,500,96.02267420428467,
+newdays-3,newdays,conventional [response],4,500,96.19307434158829,
+newdays-3,newdays,resp (same equations) [full],4,500,97.95917014863522,0.19
+newdays-3,newdays,resp (same equations) [response],4,500,97.80868264102013,0.19
+newdays-3,newdays,"resp (same equations), where only [full]",4,500,96.34437946718647,0.17333333333333334
+newdays-3,newdays,"resp (same equations), where only [response]",4,500,97.22713668107748,0.17333333333333334
+newdays-3,newdays,resp (additive) [full],4,500,95.42771050236661,0.4033333333333333
+newdays-3,newdays,resp (additive) [response],4,500,97.49947306213825,0.4033333333333333
+newdays-3,newdays,"resp (additive), where only [full]",4,500,96.48759852794461,0.18666666666666668
+newdays-3,newdays,"resp (additive), where only [response]",4,500,97.22442978683,0.18666666666666668
+newrh-1,newrh,real only [full],0,377,96.88442870261052,
+newrh-1,newrh,real only [response],0,377,96.51607389056635,
+newrh-1,newrh,conventional [full],0,377,96.14637182786394,
+newrh-1,newrh,conventional [response],0,377,96.3306904010086,
+newrh-1,newrh,resp (same equations) [full],0,377,96.6991933385376,0.6511375947995667
+newrh-1,newrh,resp (same equations) [response],0,377,96.5149614375818,0.6511375947995667
+newrh-1,newrh,"resp (same equations), where only [full]",0,377,96.5149614375818,0.628385698808234
+newrh-1,newrh,"resp (same equations), where only [response]",0,377,96.6991933385376,0.628385698808234
+newrh-1,newrh,resp (additive) [full],0,377,96.3306904010086,0.8028169014084507
+newrh-1,newrh,resp (additive) [response],0,377,95.96199731031193,0.8028169014084507
+newrh-1,newrh,"resp (additive), where only [full]",0,377,96.88339449922573,0.6511375947995667
+newrh-1,newrh,"resp (additive), where only [response]",0,377,96.33185879087517,0.6511375947995667
+newrh-1,newrh,real only [full],1,377,96.88442870261052,
+newrh-1,newrh,real only [response],1,377,96.51607389056635,
+newrh-1,newrh,conventional [full],1,377,96.5149614375818,
+newrh-1,newrh,conventional [response],1,377,96.6991933385376,
+newrh-1,newrh,resp (same equations) [full],1,377,96.5149614375818,0.6825568797399784
+newrh-1,newrh,resp (same equations) [response],1,377,96.3306904010086,0.6825568797399784
+newrh-1,newrh,"resp (same equations), where only [full]",1,377,96.3306904010086,0.6446370530877573
+newrh-1,newrh,"resp (same equations), where only [response]",1,377,96.3306904010086,0.6446370530877573
+newrh-1,newrh,resp (additive) [full],1,377,96.3306904010086,0.80931744312026
+newrh-1,newrh,resp (additive) [response],1,377,96.14637182786394,0.80931744312026
+newrh-1,newrh,"resp (additive), where only [full]",1,377,96.14637182786394,0.6608884073672806
+newrh-1,newrh,"resp (additive), where only [response]",1,377,94.98305489318616,0.6608884073672806
+newrh-1,newrh,real only [full],2,377,96.70026106490197,
+newrh-1,newrh,real only [response],2,377,96.70026106490197,
+newrh-1,newrh,conventional [full],2,377,96.14637182786394,
+newrh-1,newrh,conventional [response],2,377,95.77755843235515,
+newrh-1,newrh,resp (same equations) [full],2,377,96.5149614375818,0.6489707475622969
+newrh-1,newrh,resp (same equations) [response],2,377,96.6991933385376,0.6489707475622969
+newrh-1,newrh,"resp (same equations), where only [full]",2,377,96.6991933385376,0.6170097508125677
+newrh-1,newrh,"resp (same equations), where only [response]",2,377,96.3306904010086,0.6170097508125677
+newrh-1,newrh,resp (additive) [full],2,377,96.14637182786394,0.7990249187432286
+newrh-1,newrh,resp (additive) [response],2,377,95.96199731031193,0.7990249187432286
+newrh-1,newrh,"resp (additive), where only [full]",2,377,96.14637182786394,0.6327193932827736
+newrh-1,newrh,"resp (additive), where only [response]",2,377,96.14637182786394,0.6327193932827736
+newrh-1,newrh,real only [full],3,377,96.88442870261052,
+newrh-1,newrh,real only [response],3,377,96.51607389056635,
+newrh-1,newrh,conventional [full],3,377,96.14637182786394,
+newrh-1,newrh,conventional [response],3,377,95.77755843235515,
+newrh-1,newrh,resp (same equations) [full],3,377,96.6991933385376,0.6793066088840737
+newrh-1,newrh,resp (same equations) [response],3,377,96.3306904010086,0.6793066088840737
+newrh-1,newrh,"resp (same equations), where only [full]",3,377,96.6991933385376,0.6446370530877573
+newrh-1,newrh,"resp (same equations), where only [response]",3,377,96.6991933385376,0.6446370530877573
+newrh-1,newrh,resp (additive) [full],3,377,96.14637182786394,0.8206933911159263
+newrh-1,newrh,resp (additive) [response],3,377,96.14637182786394,0.8206933911159263
+newrh-1,newrh,"resp (additive), where only [full]",3,377,96.5149614375818,0.671180931744312
+newrh-1,newrh,"resp (additive), where only [response]",3,377,96.5149614375818,0.671180931744312
+newrh-1,newrh,real only [full],4,377,96.88442870261052,
+newrh-1,newrh,real only [response],4,377,96.51607389056635,
+newrh-1,newrh,conventional [full],4,377,96.51378166442728,
+newrh-1,newrh,conventional [response],4,377,96.14504637890235,
+newrh-1,newrh,resp (same equations) [full],4,377,96.5149614375818,0.6560130010834236
+newrh-1,newrh,resp (same equations) [response],4,377,96.6991933385376,0.6560130010834236
+newrh-1,newrh,"resp (same equations), where only [full]",4,377,96.14637182786394,0.633261105092091
+newrh-1,newrh,"resp (same equations), where only [response]",4,377,96.3306904010086,0.633261105092091
+newrh-1,newrh,resp (additive) [full],4,377,95.77755843235515,0.800650054171181
+newrh-1,newrh,resp (additive) [response],4,377,95.5930467685525,0.800650054171181
+newrh-1,newrh,"resp (additive), where only [full]",4,377,96.3306904010086,0.6538461538461539
+newrh-1,newrh,"resp (additive), where only [response]",4,377,96.14637182786394,0.6538461538461539
+newrh-2,newrh,real only [full],0,546,97.97851587934096,
+newrh-2,newrh,real only [response],0,546,97.27488423212955,
+newrh-2,newrh,conventional [full],0,546,98.98395847762936,
+newrh-2,newrh,conventional [response],0,546,97.40243773723569,
+newrh-2,newrh,resp (same equations) [full],0,546,98.58866547509571,0.600132625994695
+newrh-2,newrh,resp (same equations) [response],0,546,98.85207039320098,0.600132625994695
+newrh-2,newrh,"resp (same equations), where only [full]",0,546,98.35210874715962,0.5848806366047745
+newrh-2,newrh,"resp (same equations), where only [response]",0,546,99.23719219493869,0.5848806366047745
+newrh-2,newrh,resp (additive) [full],0,546,98.45671928913258,0.7393899204244032
+newrh-2,newrh,resp (additive) [response],0,546,98.45671928913258,0.7393899204244032
+newrh-2,newrh,"resp (additive), where only [full]",0,546,98.85207039320098,0.5994694960212201
+newrh-2,newrh,"resp (additive), where only [response]",0,546,97.87417014378953,0.5994694960212201
+newrh-2,newrh,real only [full],1,546,97.50886546158827,
+newrh-2,newrh,real only [response],1,546,97.14249900698691,
+newrh-2,newrh,conventional [full],1,546,98.6159205812385,
+newrh-2,newrh,conventional [response],1,546,99.11547531130621,
+newrh-2,newrh,resp (same equations) [full],1,546,98.98358255433254,0.6193633952254642
+newrh-2,newrh,resp (same equations) [response],1,546,99.24733874100964,0.6193633952254642
+newrh-2,newrh,"resp (same equations), where only [full]",1,546,98.6359221783192,0.5954907161803713
+newrh-2,newrh,"resp (same equations), where only [response]",1,546,98.7680610049031,0.5954907161803713
+newrh-2,newrh,resp (additive) [full],1,546,98.6159205812385,0.75
+newrh-2,newrh,resp (additive) [response],1,546,98.97398897398898,0.75
+newrh-2,newrh,"resp (additive), where only [full]",1,546,98.50375234521577,0.6047745358090185
+newrh-2,newrh,"resp (additive), where only [response]",1,546,98.7680610049031,0.6047745358090185
+newrh-2,newrh,real only [full],2,546,97.97851587934096,
+newrh-2,newrh,real only [response],2,546,97.27488423212955,
+newrh-2,newrh,conventional [full],2,546,97.36340730560383,
+newrh-2,newrh,conventional [response],2,546,97.87227416237815,
+newrh-2,newrh,resp (same equations) [full],2,546,97.53491765686887,0.5868700265251989
+newrh-2,newrh,resp (same equations) [response],2,546,97.9013167789331,0.5868700265251989
+newrh-2,newrh,"resp (same equations), where only [full]",2,546,97.97470070495974,0.5557029177718833
+newrh-2,newrh,"resp (same equations), where only [response]",2,546,97.50361727988678,0.5557029177718833
+newrh-2,newrh,resp (additive) [full],2,546,98.13664068823442,0.7294429708222812
+newrh-2,newrh,resp (additive) [response],2,546,98.0044741933976,0.7294429708222812
+newrh-2,newrh,"resp (additive), where only [full]",2,546,98.16624980636446,0.5689655172413793
+newrh-2,newrh,"resp (additive), where only [response]",2,546,98.16624980636446,0.5689655172413793
+newrh-2,newrh,real only [full],3,546,97.01131373744003,
+newrh-2,newrh,real only [response],3,546,97.27488423212955,
+newrh-2,newrh,conventional [full],3,546,99.11547531130621,
+newrh-2,newrh,conventional [response],3,546,98.48403058929375,
+newrh-2,newrh,resp (same equations) [full],3,546,98.37154839575571,0.616710875331565
+newrh-2,newrh,resp (same equations) [response],3,546,98.50375234521577,0.616710875331565
+newrh-2,newrh,"resp (same equations), where only [full]",3,546,98.37154839575571,0.5948275862068966
+newrh-2,newrh,"resp (same equations), where only [response]",3,546,98.1653302538048,0.5948275862068966
+newrh-2,newrh,resp (additive) [full],3,546,97.84407563917631,0.746684350132626
+newrh-2,newrh,resp (additive) [response],3,546,98.24004586199709,0.746684350132626
+newrh-2,newrh,"resp (additive), where only [full]",3,546,97.60776106555603,0.600132625994695
+newrh-2,newrh,"resp (additive), where only [response]",3,546,97.13735970835761,0.600132625994695
+newrh-2,newrh,real only [full],4,546,97.97851587934096,
+newrh-2,newrh,real only [response],4,546,97.27488423212955,
+newrh-2,newrh,conventional [full],4,546,98.85165737393179,
+newrh-2,newrh,conventional [response],4,546,97.87227416237815,
+newrh-2,newrh,resp (same equations) [full],4,546,97.70990783770674,0.613395225464191
+newrh-2,newrh,resp (same equations) [response],4,546,96.4738292011019,0.613395225464191
+newrh-2,newrh,"resp (same equations), where only [full]",4,546,97.97470070495974,0.5915119363395226
+newrh-2,newrh,"resp (same equations), where only [response]",4,546,97.9013167789331,0.5915119363395226
+newrh-2,newrh,resp (additive) [full],4,546,97.69284029916528,0.7506631299734748
+newrh-2,newrh,resp (additive) [response],4,546,97.91972230370588,0.7506631299734748
+newrh-2,newrh,"resp (additive), where only [full]",4,546,97.63730330406136,0.6041114058355438
+newrh-2,newrh,"resp (additive), where only [response]",4,546,97.50474683131053,0.6041114058355438
+newrh-3,newrh,real only [full],0,377,88.89943963052106,
+newrh-3,newrh,real only [response],0,377,89.09680052808649,
+newrh-3,newrh,conventional [full],0,377,92.14182475158084,
+newrh-3,newrh,conventional [response],0,377,93.34110981033567,
+newrh-3,newrh,resp (same equations) [full],0,377,92.07321864522676,0.6300108342361863
+newrh-3,newrh,resp (same equations) [response],0,377,92.3145603237501,0.6300108342361863
+newrh-3,newrh,"resp (same equations), where only [full]",0,377,90.19941081450233,0.605092091007584
+newrh-3,newrh,"resp (same equations), where only [response]",0,377,90.94571098415716,0.605092091007584
+newrh-3,newrh,resp (additive) [full],0,377,93.1146536804937,0.7648970747562297
+newrh-3,newrh,resp (additive) [response],0,377,91.85422736122634,0.7648970747562297
+newrh-3,newrh,"resp (additive), where only [full]",0,377,92.25229020771853,0.6327193932827736
+newrh-3,newrh,"resp (additive), where only [response]",0,377,93.27669915905211,0.6327193932827736
+newrh-3,newrh,real only [full],1,377,89.32348166600917,
+newrh-3,newrh,real only [response],1,377,89.09680052808649,
+newrh-3,newrh,conventional [full],1,377,92.9254801124221,
+newrh-3,newrh,conventional [response],1,377,93.20197044334975,
+newrh-3,newrh,resp (same equations) [full],1,377,89.59817511844183,0.6408450704225352
+newrh-3,newrh,resp (same equations) [response],1,377,91.24390172431535,0.6408450704225352
+newrh-3,newrh,"resp (same equations), where only [full]",1,377,88.7856071964018,0.5926327193932828
+newrh-3,newrh,"resp (same equations), where only [response]",1,377,92.00910181544573,0.5926327193932828
+newrh-3,newrh,resp (additive) [full],1,377,94.54083200625821,0.7676056338028169
+newrh-3,newrh,resp (additive) [response],1,377,94.69508383235242,0.7676056338028169
+newrh-3,newrh,"resp (additive), where only [full]",1,377,92.96713342723783,0.6240520043336945
+newrh-3,newrh,"resp (additive), where only [response]",1,377,93.74789405363603,0.6240520043336945
+newrh-3,newrh,real only [full],2,377,88.47283611250816,
+newrh-3,newrh,real only [response],2,377,88.94902888691708,
+newrh-3,newrh,conventional [full],2,377,93.04058617082539,
+newrh-3,newrh,conventional [response],2,377,92.96995610369805,
+newrh-3,newrh,resp (same equations) [full],2,377,90.37730974881212,0.6267605633802817
+newrh-3,newrh,resp (same equations) [response],2,377,90.19941081450233,0.6267605633802817
+newrh-3,newrh,"resp (same equations), where only [full]",2,377,90.15433491239942,0.5947995666305526
+newrh-3,newrh,"resp (same equations), where only [response]",2,377,90.37730974881212,0.5947995666305526
+newrh-3,newrh,resp (additive) [full],2,377,90.82603407245963,0.7670639219934995
+newrh-3,newrh,resp (additive) [response],2,377,91.4541052472087,0.7670639219934995
+newrh-3,newrh,"resp (additive), where only [full]",2,377,91.22691222082703,0.624593716143012
+newrh-3,newrh,"resp (additive), where only [response]",2,377,92.80961256823326,0.624593716143012
+newrh-3,newrh,real only [full],3,377,89.02076507360141,
+newrh-3,newrh,real only [response],3,377,89.09680052808649,
+newrh-3,newrh,conventional [full],3,377,93.66675749043827,
+newrh-3,newrh,conventional [response],3,377,91.39102696815749,
+newrh-3,newrh,resp (same equations) [full],3,377,90.82603407245963,0.6500541711809318
+newrh-3,newrh,resp (same equations) [response],3,377,92.86782633638619,0.6500541711809318
+newrh-3,newrh,"resp (same equations), where only [full]",3,377,91.50640285017782,0.6078006500541712
+newrh-3,newrh,"resp (same equations), where only [response]",3,377,92.93812104787716,0.6078006500541712
+newrh-3,newrh,resp (additive) [full],3,377,90.83743842364532,0.781148429035753
+newrh-3,newrh,resp (additive) [response],3,377,93.51191013286257,0.781148429035753
+newrh-3,newrh,"resp (additive), where only [full]",3,377,91.55487086005154,0.6549295774647887
+newrh-3,newrh,"resp (additive), where only [response]",3,377,91.88014164458794,0.6549295774647887
+newrh-3,newrh,real only [full],4,377,88.74761618155246,
+newrh-3,newrh,real only [response],4,377,89.51687058587727,
+newrh-3,newrh,conventional [full],4,377,93.04058617082539,
+newrh-3,newrh,conventional [response],4,377,92.0222388660352,
+newrh-3,newrh,resp (same equations) [full],4,377,89.12933885646368,0.6278439869989165
+newrh-3,newrh,resp (same equations) [response],4,377,90.19961450046735,0.6278439869989165
+newrh-3,newrh,"resp (same equations), where only [full]",4,377,89.44560591206707,0.5926327193932828
+newrh-3,newrh,"resp (same equations), where only [response]",4,377,90.25075889113309,0.5926327193932828
+newrh-3,newrh,resp (additive) [full],4,377,93.27669915905211,0.7589382448537378
+newrh-3,newrh,resp (additive) [response],4,377,92.87531241695511,0.7589382448537378
+newrh-3,newrh,"resp (additive), where only [full]",4,377,91.50640285017782,0.6262188515709642
+newrh-3,newrh,"resp (additive), where only [response]",4,377,91.03686699224811,0.6262188515709642

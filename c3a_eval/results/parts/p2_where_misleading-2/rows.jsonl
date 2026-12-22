@@ -1,0 +1,1 @@
+{"split": "misleading-2", "family": "misleading", "arm": "real + plugin resp_where", "seed": 0, "macro_f1": 0.9621782092852365, "acc": 0.9346195069667739, "dc_bacc": 0.6170486974132375, "n_test": 1866, "n_dc": 409, "n_train_real": 6881, "sec_clf": 19.8, "n_synth": 11513, "n_generated": 13762, "pass_rate": 0.8365789856125563, "sec_gen": 21.3}

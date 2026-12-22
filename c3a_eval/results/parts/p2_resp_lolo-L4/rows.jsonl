@@ -1,0 +1,1 @@
+{"split": "lolo-L4", "family": "lolo", "arm": "real + plugin resp", "seed": 0, "macro_f1": 0.9939987311950993, "acc": 0.994, "dc_bacc": 0.990990990990991, "n_test": 1500, "n_dc": 72, "n_train_real": 7247, "sec_clf": 19.4, "n_synth": 12277, "n_generated": 14494, "pass_rate": 0.847040154546709, "sec_gen": 24.8}

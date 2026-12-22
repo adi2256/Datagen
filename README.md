@@ -6,7 +6,7 @@ cheap gas detector work better in conditions it never saw during training?**
 The detector has to tell apart clean air and five hazardous gases (carbon monoxide, ammonia, methane, benzene,
 toluene) using one board of 8 low-cost metal-oxide gas sensors. The end target is an ESP32 microcontroller.
 
-![Real vs synthetic sensor runs](report/figures/fig_counterfactual.png)
+![Scores of each method on each kind of test](report/figures/fig_r2_results.png)
 
 ## The problem in plain words
 
@@ -24,10 +24,12 @@ C3A stands for **condition-aware, counterfactual, adaptive augmentation**.
 
 - **Condition-aware:** each synthetic recording is built for a chosen gas, fan speed, distance from the source,
   heater voltage and sensor drift state.
-- **Counterfactual:** "what would this exact gas recording look like if it had been made on a different day?"
-  The generator takes the gas response from one real recording and the drift/background from another recording of a
-  *different* gas. That breaks the link between gas and date, so the model can no longer cheat.
-- **Adaptive:** the detector's own mistakes decide which conditions to generate more of.
+- **Counterfactual:** "what would this gas look like on another day, at another distance or another heater voltage?"
+  The current generator (`resp_v`) models the size of each sensor's response as three factors multiplied together:
+  how strongly the gas moves that sensor, how much gas reaches the board at that fan speed and distance (shared by all
+  gases), and how sensitive the sensor was that day. Because the factors are shared, it can build a gas at a
+  condition never recorded for that gas.
+- **Adaptive:** the detector's own mistakes decide which conditions to generate more of. (Tested; it did not help.)
 
 Every synthetic run passes plausibility checks (value ranges, jump sizes, sensor agreement) before it is used.
 
@@ -35,37 +37,47 @@ Every synthetic run passes plausibility checks (value ranges, jump sizes, sensor
 
 | Folder | What it is |
 |---|---|
-| [`c3a_generator/c3a`](c3a_generator/c3a) | The generator: splits real runs into baseline, gas response and noise, then recombines them. Plus plausibility checks, features and test splits. |
-| [`c3a_generator/experiments`](c3a_generator/experiments) | Experiments comparing real-only, ordinary augmentation and C3A. |
-| [`c3a_generator/gan_arm`](c3a_generator/gan_arm) | A comparison: a conditional GAN (a neural-network generator) instead of the C3A generator. |
+| [`c3a_generator/c3a`](c3a_generator/c3a) | The first generator (swaps the drift state), plausibility checks, features and the original splits. |
+| [`c3a_generator/response_arm`](c3a_generator/response_arm) | **The current generator (`resp_v`)**, which models the gas response itself. |
+| [`c3a_eval`](c3a_eval) | One shared test bench: 19 methods x 19 test splits x 5 seeds, with confidence intervals. Plain summary: [`RESULTS.md`](c3a_eval/RESULTS.md). |
+| [`c3a_external_uci487`](c3a_external_uci487) | Check on a second, outside dataset (UCI 487, carbon monoxide in humid air). |
+| [`c3a_additive_test`](c3a_additive_test) | Check whether the version that worked on outside data also works on the wind tunnel data. |
+| [`c3a_generator/gan_arm`](c3a_generator/gan_arm) | Comparison: a conditional GAN (a neural-network generator). |
 | [`c3a_generator/adaptive`](c3a_generator/adaptive) | The adaptive loop, where the detector's errors guide what gets generated. |
 | [`c3a_generator/home_activity_v0`](c3a_generator/home_activity_v0) | An early first try on a different UCI gas dataset (home activity). |
 | [`c3a_esp32`](c3a_esp32) | A tiny int8 neural network (1,686 parameters) for the ESP32, exported to C, with an Arduino sketch and a host-side test. |
-| [`report`](report) | Progress report (PDF) and slides. |
+| [`report`](report) | Review 2 report (PDF) and slides, plus the earlier progress report. |
 
-Each folder has its own README with full details and result tables.
+Each folder has its own README or RESULTS file with full details.
 
-## Main results so far (honest version)
+## Main results (honest version)
 
-Scores are macro-F1 in %, averaged over several random seeds. "Date-misleading" tests are built so the
-recording-date shortcut points to the *wrong* gas, which is the test that matters most.
+Scores are macro-F1 (0 to 100, higher is better), mean of 5 seeds, on the wind tunnel data. Each column is a kind
+of test where something was kept out of training:
 
-| Training data | New distance (leave one out) | Date-misleading test |
-|---|---|---|
-| Real data only | 94.5 | 86.5 |
-| Real + ordinary augmentation (noise, scaling) | 93.7 | 85.7 |
-| **Real + C3A counterfactuals** | **95.2** | **89.9** |
-| Real + adaptive C3A | 94.7 – 95.0 | 89.5 – 89.9 |
-| Real + conditional GAN (with a date-confound penalty) | 93.7 | 91.8 |
+| Training data | Date points to the wrong gas | Unseen gas x heater voltage | Unseen gas x fan speed | Unseen 2 weeks | Unseen distance |
+|---|---|---|---|---|---|
+| Real data only | 86.5 | 79.3 | **93.8** | 96.3 | 94.5 |
+| Best simple method (clean air subtracted + ordinary augmentation) | 92.7 | 69.3 | 84.3 | 95.2 | 94.6 |
+| First C3A generator (drift swap only) | 89.8 | 60.9 | 82.8 | 94.8 | 95.1 |
+| Conditional GAN, drift and gas kept apart | 91.7 | 74.3 | 90.0 | 96.5 | 93.8 |
+| **Current C3A generator (`resp_v`)** | **94.4** | **92.4** | 88.2 | **98.1** | **95.7** |
 
 What this means:
 
-- C3A counterfactuals help when the date shortcut would mislead the model (+3.4 points) and on unseen distances.
-- Letting the detector steer generation (adaptive) did **not** beat plain C3A at the same data budget.
-- Simply removing the absolute baseline from the inputs ("response features") is a strong, simple fix too
-  (about 92 % on the misleading test). The ESP32 detector uses that, plus synthetic clean air, and cuts false
-  alarms before gas release from 5.4 % to 0.5 % of runs.
-- No ESP32 board was available: model size comes from a real ESP32 build, but speed is an estimate.
+- The current generator is best on **four of the five** kinds of test. Against the best simple method it gains +1.7
+  where the date misleads, +23.1 on unseen gas x heater-voltage pairs, +2.9 on the unseen weeks and +1.2 on unseen
+  distances (all significant after correcting for many comparisons).
+- It is **not** best everywhere: on gas x fan-speed pairs never seen in training, plain real data (93.8) beats it (88.2).
+- Letting the detector steer generation (adaptive C3A) never beat the plain generator.
+- **Outside data (UCI 487):** with the same equations the generator gave no gain. A version where humidity *adds* a
+  shift instead of multiplying the response gained +2.8 on the main test. On the wind tunnel data that additive
+  version was about 1 point worse than `resp_v` on two test types, so **no single generator is best on both datasets**.
+  The supported claim is narrower: the method carries over when the way each condition acts on the sensor is modelled
+  to suit that sensor.
+- The ESP32 detector (built before `resp_v`) uses clean-air-subtracted inputs plus synthetic clean air, and cuts false
+  alarms before gas release from 5.4 % to 0.5 % of runs. No board was available: model size comes from a real ESP32
+  build, but speed is an estimate.
 
 ## Data
 
@@ -81,14 +93,16 @@ python c3a_generator/adapters/extract_windtunnel.py WTD_upload.zip c3a_generator
     --gases CO_4000 Ammonia_10000 Methane_1000 Benzene_200 Toluene_200
 ```
 
-Trained GAN checkpoints are also left out; the GAN
-scripts retrain them.
+Trained GAN checkpoints are left out (the GAN scripts retrain them). The outside-data check uses
+[UCI 487](https://archive.ics.uci.edu/dataset/487) (Burgués et al. 2018, CC BY 4.0); its compact extracted file is included in
+`c3a_external_uci487/results/uci487_runs.npz`.
 
 ## Status
 
-Work in progress for a university research review (December 2026). Results come from one sensor board of one
-dataset and a random-forest or small MLP classifier, so treat them as early evidence, not a final claim.
+Research project for a university review (December 2026). Main results come from one sensor board of one dataset,
+with a random-forest classifier on run-level features, and the 19 test splits were also used while developing the
+generator. Treat them as early evidence, not a final claim.
 
 ## License
 
-Code: MIT (see [LICENSE](LICENSE)). Dataset: CC BY 4.0, owned by its authors; cite Vergara et al. if you use it.
+Code: MIT (see [LICENSE](LICENSE)). Datasets: CC BY 4.0, owned by their authors; cite Vergara et al. (UCI 251) and Burgués et al. (UCI 487) if you use them.

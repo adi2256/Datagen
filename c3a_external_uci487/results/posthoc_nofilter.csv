@@ -1,0 +1,41 @@
+split,seed,version,f1
+combo-1,0,same equations,94.49856226977374
+combo-1,0,additive,95.8967194590109
+combo-1,1,same equations,95.35770278159454
+combo-1,1,additive,97.78150696889138
+combo-1,2,same equations,95.18148027888543
+combo-1,2,additive,97.43570820480501
+combo-1,3,same equations,95.18441283147166
+combo-1,3,additive,96.92501324854267
+combo-1,4,same equations,94.3250200027552
+combo-1,4,additive,96.57425103077277
+combo-2,0,same equations,93.55929951505675
+combo-2,0,additive,96.21738362977497
+combo-2,1,same equations,94.44899948415598
+combo-2,1,additive,96.75582255554706
+combo-2,2,same equations,94.42058319977485
+combo-2,2,additive,97.08286595384864
+combo-2,3,same equations,92.30228833044319
+combo-2,3,additive,95.60575558136533
+combo-2,4,same equations,93.82837366464175
+combo-2,4,additive,97.39426663998317
+combo-3,0,same equations,92.96489507700797
+combo-3,0,additive,97.0592592042947
+combo-3,1,same equations,93.51882259928237
+combo-3,1,additive,96.89136330147475
+combo-3,2,same equations,93.55496363669175
+combo-3,2,additive,96.57380883187335
+combo-3,3,same equations,94.19009512827573
+combo-3,3,additive,97.38673350051342
+combo-3,4,same equations,93.67538143542275
+combo-3,4,additive,97.08129806728665
+combo-4,0,same equations,91.96563276000305
+combo-4,0,additive,96.15119786352663
+combo-4,1,same equations,93.01311730694293
+combo-4,1,additive,97.35103739087803
+combo-4,2,same equations,92.51008410776129
+combo-4,2,additive,97.3526875192214
+combo-4,3,same equations,93.19645357436866
+combo-4,3,additive,97.78177894188389
+combo-4,4,same equations,93.37617876650425
+combo-4,4,additive,98.24549518706044

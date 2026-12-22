@@ -1,0 +1,71 @@
+family,subset,arm,estimate,lo,hi
+misleading,all,real + plugin additive,93.55,89.87,96.48
+misleading,all,real + plugin additive [response],93.29,89.73,96.09
+misleading,all,real + plugin resp_v,94.38,90.63,97.35
+misleading,all,real + plugin resp_v [response],94.28,90.6,97.19
+misleading,all,real only,86.52,81.36,90.34
+misleading,all,real only [response],91.7,87.82,94.81
+misleading,all,real + conventional aug [response],92.66,88.57,95.82
+misleading,drift-clean,real + plugin additive,81.25,73.92,87.4
+misleading,drift-clean,real + plugin additive [response],80.97,73.71,87.17
+misleading,drift-clean,real + plugin resp_v,84.58,77.14,91.32
+misleading,drift-clean,real + plugin resp_v [response],84.12,76.44,91.01
+misleading,drift-clean,real only,55.9,48.5,68.0
+misleading,drift-clean,real only [response],79.53,72.42,85.35
+misleading,drift-clean,real + conventional aug [response],82.17,75.12,87.74
+combo-gv,all,real + plugin additive,91.92,90.55,93.17
+combo-gv,all,real + plugin additive [response],91.48,90.08,92.8
+combo-gv,all,real + plugin resp_v,92.41,91.38,93.31
+combo-gv,all,real + plugin resp_v [response],92.17,91.11,93.13
+combo-gv,all,real only,79.28,77.22,81.31
+combo-gv,all,real only [response],75.09,73.31,76.7
+combo-gv,all,real + conventional aug [response],69.34,67.42,71.28
+combo-gv,drift-clean,real + plugin additive,87.05,84.9,89.11
+combo-gv,drift-clean,real + plugin additive [response],86.61,84.36,88.61
+combo-gv,drift-clean,real + plugin resp_v,87.81,85.97,89.44
+combo-gv,drift-clean,real + plugin resp_v [response],87.6,85.82,89.21
+combo-gv,drift-clean,real only,72.09,69.53,74.77
+combo-gv,drift-clean,real only [response],65.73,62.48,68.49
+combo-gv,drift-clean,real + conventional aug [response],58.47,54.1,62.14
+combo-gf,all,real + plugin additive,90.46,85.63,94.34
+combo-gf,all,real + plugin additive [response],89.89,84.94,93.76
+combo-gf,all,real + plugin resp_v,88.2,83.8,91.54
+combo-gf,all,real + plugin resp_v [response],87.92,83.67,91.15
+combo-gf,all,real only,93.83,89.88,96.93
+combo-gf,all,real only [response],81.96,78.52,84.84
+combo-gf,all,real + conventional aug [response],84.31,80.59,87.61
+combo-gf,drift-clean,real + plugin additive,78.43,64.74,91.71
+combo-gf,drift-clean,real + plugin additive [response],77.77,63.88,91.09
+combo-gf,drift-clean,real + plugin resp_v,82.63,69.51,94.26
+combo-gf,drift-clean,real + plugin resp_v [response],82.01,68.48,94.05
+combo-gf,drift-clean,real only,84.89,73.62,93.8
+combo-gf,drift-clean,real only [response],63.78,54.46,71.86
+combo-gf,drift-clean,real + conventional aug [response],68.77,61.64,76.31
+timeblock,all,real + plugin additive,95.72,82.04,98.99
+timeblock,all,real + plugin additive [response],95.17,82.11,98.31
+timeblock,all,real + plugin resp_v,98.13,86.61,99.62
+timeblock,all,real + plugin resp_v [response],97.83,86.59,99.37
+timeblock,all,real only,96.27,85.69,98.82
+timeblock,all,real only [response],95.5,82.29,98.4
+timeblock,all,real + conventional aug [response],95.23,79.87,98.26
+timeblock,drift-clean,real + plugin additive,81.74,63.27,95.12
+timeblock,drift-clean,real + plugin additive [response],77.96,59.57,91.14
+timeblock,drift-clean,real + plugin resp_v,89.5,75.66,97.06
+timeblock,drift-clean,real + plugin resp_v [response],88.97,76.35,96.23
+timeblock,drift-clean,real only,81.25,66.26,93.48
+timeblock,drift-clean,real only [response],79.9,63.14,91.64
+timeblock,drift-clean,real + conventional aug [response],78.57,61.14,91.0
+lolo,all,real + plugin additive,94.73,94.23,95.17
+lolo,all,real + plugin additive [response],94.39,93.89,94.87
+lolo,all,real + plugin resp_v,95.75,95.3,96.17
+lolo,all,real + plugin resp_v [response],95.74,95.23,96.21
+lolo,all,real only,94.46,93.92,94.93
+lolo,all,real only [response],93.93,93.42,94.41
+lolo,all,real + conventional aug [response],94.58,94.05,95.03
+lolo,drift-clean,real + plugin additive,85.57,83.62,87.25
+lolo,drift-clean,real + plugin additive [response],84.72,82.86,86.5
+lolo,drift-clean,real + plugin resp_v,86.36,84.51,88.13
+lolo,drift-clean,real + plugin resp_v [response],86.26,84.3,88.23
+lolo,drift-clean,real only,75.54,72.25,78.33
+lolo,drift-clean,real only [response],81.37,79.49,83.2
+lolo,drift-clean,real + conventional aug [response],83.99,82.07,85.82
