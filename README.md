@@ -99,7 +99,7 @@ Trained GAN checkpoints are left out (the GAN scripts retrain them). The outside
 
 ## Reproducing the results
 
-Checked on 22 Dec 2026 from a fresh clone of this repository (Python 3.13, scikit-learn 1.8, 4 CPU cores):
+Checked on 22 Dec 2026 from a fresh clone of this repository (Python 3.13, scikit-learn 1.10, 4 CPU cores):
 
 - **Outside data (UCI 487):** `python c3a_external_uci487/code/run_eval.py c3a_external_uci487/results/uci487_runs.npz OUT`
   (about 10 minutes), then `summarize.py OUT`. All 780 scores matched the saved ones exactly.
