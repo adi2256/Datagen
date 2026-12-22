@@ -97,6 +97,26 @@ Trained GAN checkpoints are left out (the GAN scripts retrain them). The outside
 [UCI 487](https://archive.ics.uci.edu/dataset/487) (Burgués et al. 2018, CC BY 4.0); its compact extracted file is included in
 `c3a_external_uci487/results/uci487_runs.npz`.
 
+## Reproducing the results
+
+Checked on 22 Dec 2026 from a fresh clone of this repository (Python 3.13, scikit-learn 1.8, 4 CPU cores):
+
+- **Outside data (UCI 487):** `python c3a_external_uci487/code/run_eval.py c3a_external_uci487/results/uci487_runs.npz OUT`
+  (about 10 minutes), then `summarize.py OUT`. All 780 scores matched the saved ones exactly.
+- **Wind tunnel, main tests:** real data only, the best simple method and `resp_v`, on the 4 "date points to the wrong
+  gas" splits and the 5 "unseen gas x heater voltage" splits, 5 seeds each (315 scores, about 45 minutes):
+
+  ```bash
+  python c3a_eval/experiments/run_eval.py c3a_generator/data/wt5_board5.npz OUT --part check \
+      --splits misleading-1 misleading-2 misleading-3 misleading-4 \
+      --arms real conventional plugin:resp_v --threads 1
+  ```
+
+  All 315 scores matched the saved ones exactly (for example 94.4 / 92.7 / 86.5 on the date-misleading tests, and
+  92.4 / 69.3 / 79.3 on unseen gas x voltage). Each worker needs about 3.5 GB of memory.
+
+The other test types (fan speed, time block, distance) and the GAN arms were not rerun.
+
 ## Status
 
 Research project for a university review (December 2026). Main results come from one sensor board of one dataset,
